@@ -1,105 +1,89 @@
 {
-  "generated_at_utc": "2026-11-30T17:29:33.037310+00:00",
-  "generated_at_paris": "2026-11-30T18:29:33.037310+01:00",
-  "date_paris": "2026-11-30",
+  "generated_at_utc": "2026-12-01T23:27:39.753895+00:00",
+  "generated_at_paris": "2026-12-02T00:27:39.753895+01:00",
+  "date_paris": "2026-12-02",
   "indices": {
     "DAX": {
-      "open": 25409.5391,
-      "high": 25472.1797,
-      "low": 25292.7598,
-      "close": 25441.2402,
-      "date": "2026-11-27"
+      "open": 25591.6895,
+      "high": 25619.0293,
+      "low": 25359.5098,
+      "close": 25373.6797,
+      "date": "2026-11-30"
     },
     "CAC": {
-      "open": 8106.5698,
-      "high": 8172.46,
-      "low": 8106.5698,
-      "close": 8156.0898,
-      "date": "2026-11-27"
+      "open": 8189.75,
+      "high": 8205.96,
+      "low": 8149.7998,
+      "close": 8150.1099,
+      "date": "2026-11-30"
     },
     "FTSE": {
-      "open": 10609.2002,
-      "high": 10714.0996,
-      "low": 10609.2002,
-      "close": 10698.7998,
-      "date": "2026-11-27"
+      "open": 10699.5,
+      "high": 10750.0,
+      "low": 10689.7998,
+      "close": 10695.2002,
+      "date": "2026-11-30"
     },
     "SPX": {
-      "open": 7262.6099,
-      "high": 7304.1001,
-      "low": 7211.46,
-      "close": 7297.4902,
-      "date": "2026-11-27"
+      "open": 7328.27,
+      "high": 7372.7002,
+      "low": 7304.9399,
+      "close": 7344.73,
+      "date": "2026-11-30"
     },
     "NDX": {
-      "open": 26479.9707,
-      "high": 26757.1992,
-      "low": 26166.8691,
-      "close": 26726.3906,
-      "date": "2026-11-27"
+      "open": 26890.6895,
+      "high": 27191.7402,
+      "low": 26853.8594,
+      "close": 27065.4297,
+      "date": "2026-11-30"
     },
     "DJI": {
-      "open": 50458.8594,
-      "high": 50830.1914,
-      "low": 50398.2891,
-      "close": 50774.9414,
-      "date": "2026-11-27"
+      "open": 51012.5117,
+      "high": 51073.1797,
+      "low": 50754.2188,
+      "close": 50823.7305,
+      "date": "2026-11-30"
     },
     "N225": {
-      "open": 57669.7891,
-      "high": 58738.0195,
-      "low": 57447.1602,
-      "close": 58711.1094,
-      "date": "2026-11-27"
+      "open": 59289.5195,
+      "high": 60089.2617,
+      "low": 59279.1406,
+      "close": 60070.75,
+      "date": "2026-11-30"
     },
     "HSI": {
-      "open": 22263.6992,
-      "high": 22781.0293,
-      "low": 22263.6992,
-      "close": 22694.7695,
-      "date": "2026-11-27"
+      "open": 22808.0195,
+      "high": 22949.0898,
+      "low": 22703.9609,
+      "close": 22902.4297,
+      "date": "2026-11-30"
     }
   },
   "forex": {
     "EURUSD": {
-      "open": 1.097,
-      "high": 1.0987,
-      "low": 1.0935,
-      "close": 1.0972,
-      "date": "2026-11-27"
+      "open": 1.0932,
+      "high": 1.0932,
+      "low": 1.0866,
+      "close": 1.0933,
+      "date": "2026-11-30"
     },
     "GBPUSD": {
-      "open": 1.3107,
-      "high": 1.3135,
-      "low": 1.3094,
-      "close": 1.3107,
-      "date": "2026-11-27"
+      "open": 1.3095,
+      "high": 1.3095,
+      "low": 1.3016,
+      "close": 1.3096,
+      "date": "2026-11-30"
     }
   },
   "vix": {
-    "value": 22.3,
-    "change_24h_pct": -6.34,
-    "date": "2026-11-30"
+    "value": 19.26,
+    "change_24h_pct": -12.3,
+    "date": "2026-12-01"
   },
   "macro_calendar_today": [
     {
-      "time_paris": "08:29",
-      "country": "EUR",
-      "indicator": "German Prelim CPI m/m",
-      "consensus": "-0.3%",
-      "previous": "-0.2%",
-      "impact": "Medium"
-    },
-    {
-      "time_paris": "15:30",
-      "country": "EUR",
-      "indicator": "ECB President Lagarde Speaks",
-      "consensus": "",
-      "previous": "",
-      "impact": "Medium"
-    },
-    {
-      "time_paris": "17:30",
+      "time_paris": "09:40",
       "country": "EUR",
       "indicator": "ECB President Lagarde Speaks",
       "consensus": "",
@@ -109,52 +93,52 @@
   ],
   "news_bbc": [
     {
-      "title": "Should I fix my energy bill? Four things to consider as prices soar",
-      "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
-      "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 10:13:20 GMT"
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+      "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 01 Dec 2026 21:10:26 GMT"
     },
     {
-      "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
-      "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 15:11:54 GMT"
+      "title": "Ford to end car production in Germany after more than 100 years",
+      "summary": "The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable.",
+      "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 01 Dec 2026 13:54:09 GMT"
     },
     {
-      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-      "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
-      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 10:17:10 GMT"
+      "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
+      "summary": "The discount chain has been put on the market just days after the collapse of rival Poundland.",
+      "url": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 01 Dec 2026 22:23:25 GMT"
     },
     {
-      "title": "Are you paying too much tax? Here's how to check",
-      "summary": "Millions of people will receive their tax code digitally rather than through the post from February.",
-      "url": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 09:33:20 GMT"
+      "title": "How Nvidia became a money-making machine worth trillions",
+      "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 01 Dec 2026 10:22:28 GMT"
     },
     {
-      "title": "Graduates from poor backgrounds earn £6,000 a year less over their careers, think tank says",
-      "summary": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
-      "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 00:02:13 GMT"
+      "title": "Thames Water's lenders submit last ditch rescue plan",
+      "summary": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.",
+      "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 01 Dec 2026 10:46:08 GMT"
     },
     {
-      "title": "Why is there a shortage of 'wizard' elevator mechanics?",
-      "summary": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?",
-      "url": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 00:02:19 GMT"
+      "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+      "summary": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 01 Dec 2026 08:40:34 GMT"
     },
     {
-      "title": "Flights resume at Edinburgh Airport after EasyJet plane incident",
-      "summary": "Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched.",
-      "url": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 17:16:09 GMT"
+      "title": "Post Office Horizon scandal victim calls for action as inquiry focuses on 15 suspects",
+      "summary": "More than 900 sub-postmasters were wrongly prosecuted due to incorrect information provided by the Horizon computer system.",
+      "url": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 01 Dec 2026 11:49:59 GMT"
     },
     {
-      "title": "Some Scots in higher council tax bands to get £100 energy payment",
-      "summary": "The support is to be passed on to lower-income households in council tax bands E to H, John Swinney says.",
-      "url": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 16:04:08 GMT"
+      "title": "Below-inflation public sector pay would be a 'disgrace', union says",
+      "summary": "The Treasury has warned government departments against offering more than they can afford next year.",
+      "url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 01 Dec 2026 16:46:54 GMT"
     }
   ],
   "sources_status": {
