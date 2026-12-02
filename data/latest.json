@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-01T23:27:39.753895+00:00",
-  "generated_at_paris": "2026-12-02T00:27:39.753895+01:00",
+  "generated_at_utc": "2026-12-02T00:29:30.734385+00:00",
+  "generated_at_paris": "2026-12-02T01:29:30.734385+01:00",
   "date_paris": "2026-12-02",
   "indices": {
     "DAX": {
@@ -25,25 +25,25 @@
       "date": "2026-11-30"
     },
     "SPX": {
-      "open": 7328.27,
-      "high": 7372.7002,
-      "low": 7304.9399,
-      "close": 7344.73,
-      "date": "2026-11-30"
+      "open": 7368.4702,
+      "high": 7417.3599,
+      "low": 7350.23,
+      "close": 7404.2002,
+      "date": "2026-12-01"
     },
     "NDX": {
-      "open": 26890.6895,
-      "high": 27191.7402,
-      "low": 26853.8594,
-      "close": 27065.4297,
-      "date": "2026-11-30"
+      "open": 27203.9434,
+      "high": 27570.9336,
+      "low": 27103.3848,
+      "close": 27523.7676,
+      "date": "2026-12-01"
     },
     "DJI": {
-      "open": 51012.5117,
-      "high": 51073.1797,
-      "low": 50754.2188,
-      "close": 50823.7305,
-      "date": "2026-11-30"
+      "open": 50771.1719,
+      "high": 51070.8906,
+      "low": 50703.3281,
+      "close": 50935.3281,
+      "date": "2026-12-01"
     },
     "N225": {
       "open": 59289.5195,
@@ -62,18 +62,18 @@
   },
   "forex": {
     "EURUSD": {
-      "open": 1.0932,
-      "high": 1.0932,
-      "low": 1.0866,
-      "close": 1.0933,
-      "date": "2026-11-30"
+      "open": 1.0884,
+      "high": 1.0927,
+      "low": 1.0854,
+      "close": 1.0883,
+      "date": "2026-12-01"
     },
     "GBPUSD": {
-      "open": 1.3095,
-      "high": 1.3095,
-      "low": 1.3016,
-      "close": 1.3096,
-      "date": "2026-11-30"
+      "open": 1.3042,
+      "high": 1.3092,
+      "low": 1.3012,
+      "close": 1.3041,
+      "date": "2026-12-01"
     }
   },
   "vix": {
@@ -92,6 +92,12 @@
     }
   ],
   "news_bbc": [
+    {
+      "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
+      "summary": "The US billionaire and philanthropist nicknamed the \"the Sage of Omaha\"",
+      "url": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 02 Dec 2026 00:09:36 GMT"
+    },
     {
       "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
       "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
@@ -133,12 +139,6 @@
       "summary": "More than 900 sub-postmasters were wrongly prosecuted due to incorrect information provided by the Horizon computer system.",
       "url": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 01 Dec 2026 11:49:59 GMT"
-    },
-    {
-      "title": "Below-inflation public sector pay would be a 'disgrace', union says",
-      "summary": "The Treasury has warned government departments against offering more than they can afford next year.",
-      "url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 16:46:54 GMT"
     }
   ],
   "sources_status": {
