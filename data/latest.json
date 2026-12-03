@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-03T04:35:39.100677+00:00",
-  "generated_at_paris": "2026-12-03T05:35:39.100677+01:00",
+  "generated_at_utc": "2026-12-03T05:41:12.536192+00:00",
+  "generated_at_paris": "2026-12-03T06:41:12.536192+01:00",
   "date_paris": "2026-12-03",
   "indices": {
     "DAX": {
@@ -32,10 +32,10 @@
       "date": "2026-12-02"
     },
     "NDX": {
-      "open": 27374.3066,
-      "high": 27511.2344,
-      "low": 27202.1211,
-      "close": 27367.5547,
+      "open": 27374.3105,
+      "high": 27511.2305,
+      "low": 27202.1191,
+      "close": 27367.5605,
       "date": "2026-12-02"
     },
     "DJI": {
@@ -110,7 +110,7 @@
       "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
       "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
       "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 04:17:37 GMT"
+      "published": "Thu, 03 Dec 2026 05:14:35 GMT"
     },
     {
       "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
