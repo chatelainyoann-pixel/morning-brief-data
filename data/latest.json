@@ -1,144 +1,152 @@
 {
-  "generated_at_utc": "2026-12-02T00:29:30.734385+00:00",
-  "generated_at_paris": "2026-12-02T01:29:30.734385+01:00",
-  "date_paris": "2026-12-02",
+  "generated_at_utc": "2026-12-03T04:35:39.100677+00:00",
+  "generated_at_paris": "2026-12-03T05:35:39.100677+01:00",
+  "date_paris": "2026-12-03",
   "indices": {
     "DAX": {
-      "open": 25591.6895,
-      "high": 25619.0293,
-      "low": 25359.5098,
-      "close": 25373.6797,
-      "date": "2026-11-30"
+      "open": 25617.9297,
+      "high": 25840.1797,
+      "low": 25568.5391,
+      "close": 25801.2402,
+      "date": "2026-12-02"
     },
     "CAC": {
-      "open": 8189.75,
-      "high": 8205.96,
-      "low": 8149.7998,
-      "close": 8150.1099,
-      "date": "2026-11-30"
+      "open": 8248.6396,
+      "high": 8377.29,
+      "low": 8247.96,
+      "close": 8359.0898,
+      "date": "2026-12-02"
     },
     "FTSE": {
-      "open": 10699.5,
-      "high": 10750.0,
-      "low": 10689.7998,
-      "close": 10695.2002,
-      "date": "2026-11-30"
+      "open": 10785.5996,
+      "high": 10945.2998,
+      "low": 10785.5,
+      "close": 10924.0996,
+      "date": "2026-12-02"
     },
     "SPX": {
-      "open": 7368.4702,
-      "high": 7417.3599,
-      "low": 7350.23,
-      "close": 7404.2002,
-      "date": "2026-12-01"
+      "open": 7390.6802,
+      "high": 7427.3599,
+      "low": 7381.75,
+      "close": 7401.2598,
+      "date": "2026-12-02"
     },
     "NDX": {
-      "open": 27203.9434,
-      "high": 27570.9336,
-      "low": 27103.3848,
-      "close": 27523.7676,
-      "date": "2026-12-01"
+      "open": 27374.3066,
+      "high": 27511.2344,
+      "low": 27202.1211,
+      "close": 27367.5547,
+      "date": "2026-12-02"
     },
     "DJI": {
-      "open": 50771.1719,
-      "high": 51070.8906,
-      "low": 50703.3281,
-      "close": 50935.3281,
-      "date": "2026-12-01"
+      "open": 50952.0898,
+      "high": 51429.3281,
+      "low": 50952.0898,
+      "close": 51257.3203,
+      "date": "2026-12-02"
     },
     "N225": {
-      "open": 59289.5195,
-      "high": 60089.2617,
-      "low": 59279.1406,
-      "close": 60070.75,
-      "date": "2026-11-30"
+      "open": 60683.6484,
+      "high": 61764.4688,
+      "low": 60557.9609,
+      "close": 60632.7305,
+      "date": "2026-12-02"
     },
     "HSI": {
-      "open": 22808.0195,
-      "high": 22949.0898,
-      "low": 22703.9609,
-      "close": 22902.4297,
-      "date": "2026-11-30"
+      "open": 22635.0195,
+      "high": 22721.5898,
+      "low": 22466.8691,
+      "close": 22663.3496,
+      "date": "2026-12-02"
     }
   },
   "forex": {
     "EURUSD": {
-      "open": 1.0884,
-      "high": 1.0927,
-      "low": 1.0854,
-      "close": 1.0883,
-      "date": "2026-12-01"
+      "open": 1.0858,
+      "high": 1.0873,
+      "low": 1.0833,
+      "close": 1.0858,
+      "date": "2026-12-02"
     },
     "GBPUSD": {
-      "open": 1.3042,
-      "high": 1.3092,
-      "low": 1.3012,
-      "close": 1.3041,
-      "date": "2026-12-01"
+      "open": 1.3014,
+      "high": 1.3036,
+      "low": 1.3003,
+      "close": 1.3015,
+      "date": "2026-12-02"
     }
   },
   "vix": {
-    "value": 19.26,
-    "change_24h_pct": -12.3,
-    "date": "2026-12-01"
+    "value": 18.38,
+    "change_24h_pct": -4.57,
+    "date": "2026-12-02"
   },
   "macro_calendar_today": [
     {
-      "time_paris": "09:40",
+      "time_paris": "10:00",
       "country": "EUR",
       "indicator": "ECB President Lagarde Speaks",
       "consensus": "",
       "previous": "",
       "impact": "Medium"
+    },
+    {
+      "time_paris": "16:00",
+      "country": "USD",
+      "indicator": "ISM Services PMI",
+      "consensus": "54.6",
+      "previous": "54.5",
+      "impact": "Medium"
     }
   ],
   "news_bbc": [
     {
-      "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
-      "summary": "The US billionaire and philanthropist nicknamed the \"the Sage of Omaha\"",
-      "url": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 00:09:36 GMT"
+      "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+      "summary": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
+      "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 00:01:15 GMT"
     },
     {
-      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-      "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 21:10:26 GMT"
+      "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
+      "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 04:17:37 GMT"
     },
     {
-      "title": "Ford to end car production in Germany after more than 100 years",
-      "summary": "The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable.",
-      "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 13:54:09 GMT"
+      "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+      "summary": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
+      "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 00:31:07 GMT"
     },
     {
-      "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
-      "summary": "The discount chain has been put on the market just days after the collapse of rival Poundland.",
-      "url": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 22:23:25 GMT"
+      "title": "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
+      "summary": "The Candy Kittens founder on the cost of taking shortcuts, and building a personal brand.",
+      "url": "https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 00:01:33 GMT"
     },
     {
-      "title": "How Nvidia became a money-making machine worth trillions",
-      "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
-      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 10:22:28 GMT"
+      "title": "Decision on Rosebank oil field likely to be pushed into next year",
+      "summary": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
+      "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 02 Dec 2026 22:37:03 GMT"
     },
     {
-      "title": "Thames Water's lenders submit last ditch rescue plan",
-      "summary": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.",
-      "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 10:46:08 GMT"
+      "title": "'It used to be against my morals': The young defence entrepreneurs",
+      "summary": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 00:08:05 GMT"
     },
     {
-      "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
-      "summary": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 08:40:34 GMT"
+      "title": "Government confirm 'historic' £1.7bn rail fleet deal",
+      "summary": "Alstom is chosen to deliver the new fleet, which will be built at its base in Derby.",
+      "url": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 02 Dec 2026 22:00:36 GMT"
     },
     {
-      "title": "Post Office Horizon scandal victim calls for action as inquiry focuses on 15 suspects",
-      "summary": "More than 900 sub-postmasters were wrongly prosecuted due to incorrect information provided by the Horizon computer system.",
-      "url": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 11:49:59 GMT"
+      "title": "Open second bank account in case of cyber shutdown, Britons told",
+      "summary": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
+      "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 02 Dec 2026 14:48:03 GMT"
     }
   ],
   "sources_status": {
