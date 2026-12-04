@@ -1,152 +1,176 @@
 {
-  "generated_at_utc": "2026-12-03T05:41:12.536192+00:00",
-  "generated_at_paris": "2026-12-03T06:41:12.536192+01:00",
-  "date_paris": "2026-12-03",
+  "generated_at_utc": "2026-12-04T05:43:41.506409+00:00",
+  "generated_at_paris": "2026-12-04T06:43:41.506409+01:00",
+  "date_paris": "2026-12-04",
   "indices": {
     "DAX": {
-      "open": 25617.9297,
-      "high": 25840.1797,
-      "low": 25568.5391,
-      "close": 25801.2402,
-      "date": "2026-12-02"
+      "open": 25882.1895,
+      "high": 25940.4492,
+      "low": 25716.1406,
+      "close": 25812.6797,
+      "date": "2026-12-03"
     },
     "CAC": {
-      "open": 8248.6396,
-      "high": 8377.29,
-      "low": 8247.96,
-      "close": 8359.0898,
-      "date": "2026-12-02"
+      "open": 8351.9404,
+      "high": 8390.46,
+      "low": 8351.9404,
+      "close": 8365.5898,
+      "date": "2026-12-03"
     },
     "FTSE": {
-      "open": 10785.5996,
-      "high": 10945.2998,
-      "low": 10785.5,
-      "close": 10924.0996,
-      "date": "2026-12-02"
+      "open": 10925.2002,
+      "high": 10974.7002,
+      "low": 10904.7002,
+      "close": 10926.5,
+      "date": "2026-12-03"
     },
     "SPX": {
-      "open": 7390.6802,
-      "high": 7427.3599,
-      "low": 7381.75,
-      "close": 7401.2598,
-      "date": "2026-12-02"
+      "open": 7356.7598,
+      "high": 7421.7798,
+      "low": 7345.4702,
+      "close": 7405.98,
+      "date": "2026-12-03"
     },
     "NDX": {
-      "open": 27374.3105,
-      "high": 27511.2305,
-      "low": 27202.1191,
-      "close": 27367.5605,
-      "date": "2026-12-02"
+      "open": 27307.9805,
+      "high": 27747.0801,
+      "low": 27260.3398,
+      "close": 27610.9902,
+      "date": "2026-12-03"
     },
     "DJI": {
-      "open": 50952.0898,
-      "high": 51429.3281,
-      "low": 50952.0898,
-      "close": 51257.3203,
-      "date": "2026-12-02"
+      "open": 50853.1016,
+      "high": 51245.9688,
+      "low": 50736.0391,
+      "close": 51156.8711,
+      "date": "2026-12-03"
     },
     "N225": {
-      "open": 60683.6484,
-      "high": 61764.4688,
-      "low": 60557.9609,
-      "close": 60632.7305,
-      "date": "2026-12-02"
+      "open": 60832.8984,
+      "high": 61773.0117,
+      "low": 60704.1211,
+      "close": 61609.8984,
+      "date": "2026-12-03"
     },
     "HSI": {
-      "open": 22635.0195,
-      "high": 22721.5898,
-      "low": 22466.8691,
-      "close": 22663.3496,
-      "date": "2026-12-02"
+      "open": 22692.4707,
+      "high": 22711.4492,
+      "low": 22432.6895,
+      "close": 22536.6191,
+      "date": "2026-12-03"
     }
   },
   "forex": {
     "EURUSD": {
-      "open": 1.0858,
-      "high": 1.0873,
-      "low": 1.0833,
-      "close": 1.0858,
-      "date": "2026-12-02"
+      "open": 1.0843,
+      "high": 1.0843,
+      "low": 1.0809,
+      "close": 1.0844,
+      "date": "2026-12-03"
     },
     "GBPUSD": {
-      "open": 1.3014,
-      "high": 1.3036,
-      "low": 1.3003,
-      "close": 1.3015,
-      "date": "2026-12-02"
+      "open": 1.3015,
+      "high": 1.3017,
+      "low": 1.2954,
+      "close": 1.3017,
+      "date": "2026-12-03"
     }
   },
   "vix": {
-    "value": 18.38,
-    "change_24h_pct": -4.57,
-    "date": "2026-12-02"
+    "value": 18.46,
+    "change_24h_pct": 0.44,
+    "date": "2026-12-03"
   },
   "macro_calendar_today": [
     {
-      "time_paris": "10:00",
-      "country": "EUR",
-      "indicator": "ECB President Lagarde Speaks",
-      "consensus": "",
-      "previous": "",
+      "time_paris": "14:30",
+      "country": "USD",
+      "indicator": "Average Hourly Earnings m/m",
+      "consensus": "0.3%",
+      "previous": "0.4%",
+      "impact": "High"
+    },
+    {
+      "time_paris": "14:30",
+      "country": "USD",
+      "indicator": "Non-Farm Employment Change",
+      "consensus": "92K",
+      "previous": "165K",
+      "impact": "High"
+    },
+    {
+      "time_paris": "14:30",
+      "country": "USD",
+      "indicator": "Unemployment Rate",
+      "consensus": "4.1%",
+      "previous": "4.1%",
+      "impact": "High"
+    },
+    {
+      "time_paris": "16:00",
+      "country": "USD",
+      "indicator": "Prelim UoM Consumer Sentiment",
+      "consensus": "53.4",
+      "previous": "51.0",
       "impact": "Medium"
     },
     {
       "time_paris": "16:00",
       "country": "USD",
-      "indicator": "ISM Services PMI",
-      "consensus": "54.6",
-      "previous": "54.5",
+      "indicator": "Prelim UoM Inflation Expectations",
+      "consensus": "",
+      "previous": "4.3%",
       "impact": "Medium"
     }
   ],
   "news_bbc": [
     {
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns.",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 23:02:31 GMT"
+    },
+    {
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 22:51:27 GMT"
+    },
+    {
+      "title": "Bitcoin hits two-year low over AI encryption fears",
+      "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 04 Dec 2026 04:33:50 GMT"
+    },
+    {
+      "title": "Number of billionaires hits record high, banking giant says",
+      "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
+      "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 04 Dec 2026 01:51:56 GMT"
+    },
+    {
+      "title": "Three pairs of scissors? How to win at Secret Santa gifting",
+      "summary": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
+      "url": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 04 Dec 2026 00:09:49 GMT"
+    },
+    {
+      "title": "Why people see totally different social media comments",
+      "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?",
+      "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 04 Dec 2026 00:14:54 GMT"
+    },
+    {
+      "title": "Electricity grid operator boss resigns as government backs fresh leadership",
+      "summary": "The government says it supports the decision by Neso's board that fresh leadership was needed",
+      "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 17:49:22 GMT"
+    },
+    {
       "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
       "summary": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
       "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 00:01:15 GMT"
-    },
-    {
-      "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
-      "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
-      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 05:14:35 GMT"
-    },
-    {
-      "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
-      "summary": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
-      "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 00:31:07 GMT"
-    },
-    {
-      "title": "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
-      "summary": "The Candy Kittens founder on the cost of taking shortcuts, and building a personal brand.",
-      "url": "https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 00:01:33 GMT"
-    },
-    {
-      "title": "Decision on Rosebank oil field likely to be pushed into next year",
-      "summary": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
-      "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 22:37:03 GMT"
-    },
-    {
-      "title": "'It used to be against my morals': The young defence entrepreneurs",
-      "summary": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 00:08:05 GMT"
-    },
-    {
-      "title": "Government confirm 'historic' £1.7bn rail fleet deal",
-      "summary": "Alstom is chosen to deliver the new fleet, which will be built at its base in Derby.",
-      "url": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 22:00:36 GMT"
-    },
-    {
-      "title": "Open second bank account in case of cyber shutdown, Britons told",
-      "summary": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
-      "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 14:48:03 GMT"
+      "published": "Thu, 03 Dec 2026 07:12:58 GMT"
     }
   ],
   "sources_status": {
