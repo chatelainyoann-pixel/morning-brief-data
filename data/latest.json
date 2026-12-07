@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-07T16:40:15.457650+00:00",
-  "generated_at_paris": "2026-12-07T17:40:15.457650+01:00",
+  "generated_at_utc": "2026-12-07T17:37:31.893399+00:00",
+  "generated_at_paris": "2026-12-07T18:37:31.893399+01:00",
   "date_paris": "2026-12-07",
   "indices": {
     "DAX": {
@@ -77,8 +77,8 @@
     }
   },
   "vix": {
-    "value": 23.71,
-    "change_24h_pct": 9.41,
+    "value": 23.9,
+    "change_24h_pct": 10.29,
     "date": "2026-12-07"
   },
   "macro_calendar_today": [
@@ -100,6 +100,12 @@
     }
   ],
   "news_bbc": [
+    {
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "summary": "The chipmaker said those weaknesses related to Huang's affair and other policy violations.",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 16:46:39 GMT"
+    },
     {
       "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
       "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
@@ -125,28 +131,22 @@
       "published": "Mon, 07 Dec 2026 09:11:39 GMT"
     },
     {
-      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-      "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
-      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 10:47:52 GMT"
-    },
-    {
       "title": "India wants to be a chip powerhouse. What's standing in its way?",
       "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
       "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 07 Dec 2026 00:28:13 GMT"
     },
     {
+      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+      "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 10:47:52 GMT"
+    },
+    {
       "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
       "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
       "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 06 Dec 2026 01:04:36 GMT"
-    },
-    {
-      "title": "Business secretary warns against laws to slow AI development",
-      "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
-      "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 14:43:37 GMT"
     }
   ],
   "sources_status": {
