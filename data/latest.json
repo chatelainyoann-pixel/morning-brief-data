@@ -1,152 +1,144 @@
 {
-  "generated_at_utc": "2026-12-07T17:37:31.893399+00:00",
-  "generated_at_paris": "2026-12-07T18:37:31.893399+01:00",
-  "date_paris": "2026-12-07",
+  "generated_at_utc": "2026-12-08T16:13:54.556682+00:00",
+  "generated_at_paris": "2026-12-08T17:13:54.556682+01:00",
+  "date_paris": "2026-12-08",
   "indices": {
     "DAX": {
-      "open": 25721.3906,
-      "high": 25996.25,
-      "low": 25683.2891,
-      "close": 25917.0508,
-      "date": "2026-12-04"
+      "open": 25824.9707,
+      "high": 25936.0098,
+      "low": 25781.7598,
+      "close": 25799.3594,
+      "date": "2026-12-07"
     },
     "CAC": {
-      "open": 8376.5195,
-      "high": 8402.9404,
-      "low": 8344.6104,
-      "close": 8347.4004,
-      "date": "2026-12-04"
+      "open": 8334.7695,
+      "high": 8388.8701,
+      "low": 8333.8896,
+      "close": 8346.75,
+      "date": "2026-12-07"
     },
     "FTSE": {
-      "open": 10927.4004,
-      "high": 11021.5996,
-      "low": 10914.0996,
-      "close": 10976.2998,
-      "date": "2026-12-04"
+      "open": 10976.4004,
+      "high": 11023.0,
+      "low": 10956.0996,
+      "close": 10976.9004,
+      "date": "2026-12-07"
     },
     "SPX": {
-      "open": 7351.6899,
-      "high": 7372.1401,
-      "low": 7269.2002,
-      "close": 7297.0698,
-      "date": "2026-12-04"
+      "open": 7259.1001,
+      "high": 7265.6299,
+      "low": 7200.6699,
+      "close": 7222.54,
+      "date": "2026-12-07"
     },
     "NDX": {
-      "open": 27119.5801,
-      "high": 27274.0898,
-      "low": 26791.5391,
-      "close": 26895.3906,
-      "date": "2026-12-04"
+      "open": 26565.4199,
+      "high": 26635.7305,
+      "low": 26342.6504,
+      "close": 26454.1797,
+      "date": "2026-12-07"
     },
     "DJI": {
-      "open": 51143.4297,
-      "high": 51372.5391,
-      "low": 50641.4492,
-      "close": 50760.7891,
-      "date": "2026-12-04"
+      "open": 50808.5195,
+      "high": 50905.9219,
+      "low": 50322.2109,
+      "close": 50420.6094,
+      "date": "2026-12-07"
     },
     "N225": {
-      "open": 61662.6602,
-      "high": 62157.8398,
-      "low": 59748.5391,
-      "close": 59944.7305,
-      "date": "2026-12-04"
+      "open": 60407.2305,
+      "high": 60737.5703,
+      "low": 59328.7617,
+      "close": 59623.3594,
+      "date": "2026-12-07"
     },
     "HSI": {
-      "open": 22461.0898,
-      "high": 22590.3594,
-      "low": 22223.0801,
-      "close": 22272.5195,
-      "date": "2026-12-04"
+      "open": 22337.25,
+      "high": 22544.3906,
+      "low": 22206.5293,
+      "close": 22351.8594,
+      "date": "2026-12-07"
     }
   },
   "forex": {
     "EURUSD": {
-      "open": 1.0813,
-      "high": 1.0859,
-      "low": 1.0792,
-      "close": 1.0813,
-      "date": "2026-12-04"
+      "open": 1.0821,
+      "high": 1.0877,
+      "low": 1.0817,
+      "close": 1.0822,
+      "date": "2026-12-07"
     },
     "GBPUSD": {
-      "open": 1.2965,
-      "high": 1.3008,
-      "low": 1.292,
-      "close": 1.2966,
-      "date": "2026-12-04"
+      "open": 1.2984,
+      "high": 1.3019,
+      "low": 1.2977,
+      "close": 1.2985,
+      "date": "2026-12-07"
     }
   },
   "vix": {
-    "value": 23.9,
-    "change_24h_pct": 10.29,
-    "date": "2026-12-07"
+    "value": 23.3,
+    "change_24h_pct": 0.17,
+    "date": "2026-12-08"
   },
   "macro_calendar_today": [
     {
-      "time_paris": "10:15",
-      "country": "GBP",
-      "indicator": "BOE Gov Bailey Speaks",
+      "time_paris": "15:30",
+      "country": "USD",
+      "indicator": "Treasury Sec Bessent Speaks",
       "consensus": "",
       "previous": "",
       "impact": "Medium"
-    },
-    {
-      "time_paris": "14:30",
-      "country": "EUR",
-      "indicator": "ECB President-Designate Hernandez de Cos Speaks",
-      "consensus": "",
-      "previous": "",
-      "impact": "High"
     }
   ],
   "news_bbc": [
     {
-      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-      "summary": "The chipmaker said those weaknesses related to Huang's affair and other policy violations.",
-      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 16:46:39 GMT"
+      "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
+      "summary": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
+      "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 08 Dec 2026 13:37:16 GMT"
     },
     {
-      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-      "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
-      "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 14:50:45 GMT"
+      "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
+      "summary": "Just 2,227 properties have had repair works completed since the government launched a remediation programme last year.",
+      "url": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 08 Dec 2026 15:47:05 GMT"
     },
     {
-      "title": "Warning ticket prices will rise if more budget airlines collapse",
-      "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the  Middle East conflict.",
-      "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 09:09:20 GMT"
+      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+      "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 08 Dec 2026 10:17:17 GMT"
     },
     {
-      "title": "New 23-hour-a-day Wall Street trading kicks off",
-      "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
-      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 11:56:44 GMT"
+      "title": "India to release bulk whisky held in trade tariff row",
+      "summary": "The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky.",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 08 Dec 2026 11:13:22 GMT"
     },
     {
-      "title": "Are you already spending too much? Here's how to stop",
-      "summary": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 09:11:39 GMT"
+      "title": "Tories pledge to scrap stamp duty on shares for most companies",
+      "summary": "The plan received backing from the London Stock Exchange but would not initially cover the biggest companies.",
+      "url": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 08 Dec 2026 12:40:14 GMT"
     },
     {
-      "title": "India wants to be a chip powerhouse. What's standing in its way?",
-      "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
-      "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 00:28:13 GMT"
+      "title": "Social media to be banned for under-16s from May",
+      "summary": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 22:30:03 GMT"
     },
     {
-      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-      "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
-      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 10:47:52 GMT"
+      "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+      "summary": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 08 Dec 2026 11:35:44 GMT"
     },
     {
-      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-      "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
-      "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 01:04:36 GMT"
+      "title": "More than 10,000 homes built on flood-risk land this year",
+      "summary": "Thousands of new homes have been built on flood zones this year, analysis by Ordnance Survey finds.",
+      "url": "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 08 Dec 2026 01:30:12 GMT"
     }
   ],
   "sources_status": {
