@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-09T18:41:24.708684+00:00",
-  "generated_at_paris": "2026-12-09T19:41:24.708684+01:00",
+  "generated_at_utc": "2026-12-09T19:29:34.174104+00:00",
+  "generated_at_paris": "2026-12-09T20:29:34.174104+01:00",
   "date_paris": "2026-12-09",
   "indices": {
     "DAX": {
@@ -77,8 +77,8 @@
     }
   },
   "vix": {
-    "value": 21.64,
-    "change_24h_pct": -0.87,
+    "value": 22.52,
+    "change_24h_pct": 3.16,
     "date": "2026-12-09"
   },
   "macro_calendar_today": [
@@ -128,13 +128,19 @@
       "title": "Businesses told to patch systems over vulnerability in Microsoft software",
       "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
       "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 17:57:17 GMT"
+      "published": "Wed, 09 Dec 2026 19:05:08 GMT"
     },
     {
-      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber attack",
-      "summary": "Other personal information including names and dates of birth have been compromised in the incident.",
+      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+      "summary": "Other personal information including names and dates of birth was compromised in the incident.",
       "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 17:56:54 GMT"
+      "published": "Wed, 09 Dec 2026 19:19:54 GMT"
+    },
+    {
+      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+      "summary": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
+      "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 17:45:48 GMT"
     },
     {
       "title": "UK government drops JCB from event after claims it sold diggers to Russia",
@@ -143,10 +149,10 @@
       "published": "Wed, 09 Dec 2026 16:08:16 GMT"
     },
     {
-      "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
+      "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
       "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
       "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 16:08:33 GMT"
+      "published": "Wed, 09 Dec 2026 19:28:25 GMT"
     },
     {
       "title": "A resurgence for the soap that grows on trees",
@@ -165,12 +171,6 @@
       "summary": "The scandal hasn't done Abu Dhabi's reputation in the UK any good, but whether that applies more broadly is up for debate.",
       "url": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 09 Dec 2026 14:44:10 GMT"
-    },
-    {
-      "title": "Are you one of the millions who will get a £10 Christmas bonus?",
-      "summary": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.",
-      "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 00:00:11 GMT"
     }
   ],
   "sources_status": {
