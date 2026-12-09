@@ -1,144 +1,176 @@
 {
-  "generated_at_utc": "2026-12-08T17:14:55.484786+00:00",
-  "generated_at_paris": "2026-12-08T18:14:55.484786+01:00",
-  "date_paris": "2026-12-08",
+  "generated_at_utc": "2026-12-09T18:41:24.708684+00:00",
+  "generated_at_paris": "2026-12-09T19:41:24.708684+01:00",
+  "date_paris": "2026-12-09",
   "indices": {
     "DAX": {
-      "open": 25824.9707,
-      "high": 25936.0098,
-      "low": 25781.7598,
-      "close": 25799.3594,
-      "date": "2026-12-07"
+      "open": 25913.1895,
+      "high": 25984.5391,
+      "low": 25683.1406,
+      "close": 25758.9902,
+      "date": "2026-12-08"
     },
     "CAC": {
-      "open": 8334.7695,
-      "high": 8388.8701,
-      "low": 8333.8896,
-      "close": 8346.75,
-      "date": "2026-12-07"
+      "open": 8391.54,
+      "high": 8406.46,
+      "low": 8307.9004,
+      "close": 8310.46,
+      "date": "2026-12-08"
     },
     "FTSE": {
-      "open": 10976.4004,
-      "high": 11023.0,
-      "low": 10956.0996,
-      "close": 10976.9004,
-      "date": "2026-12-07"
+      "open": 10977.0,
+      "high": 11025.5996,
+      "low": 10930.0996,
+      "close": 10951.7002,
+      "date": "2026-12-08"
     },
     "SPX": {
-      "open": 7259.1001,
-      "high": 7265.6299,
-      "low": 7200.6699,
-      "close": 7222.54,
-      "date": "2026-12-07"
+      "open": 7235.29,
+      "high": 7270.1001,
+      "low": 7204.8901,
+      "close": 7257.0801,
+      "date": "2026-12-08"
     },
     "NDX": {
-      "open": 26565.4199,
-      "high": 26635.7305,
-      "low": 26342.6504,
-      "close": 26454.1797,
-      "date": "2026-12-07"
+      "open": 26560.3809,
+      "high": 26785.7207,
+      "low": 26456.1699,
+      "close": 26691.3809,
+      "date": "2026-12-08"
     },
     "DJI": {
-      "open": 50808.5195,
-      "high": 50905.9219,
-      "low": 50322.2109,
-      "close": 50420.6094,
-      "date": "2026-12-07"
+      "open": 50448.9414,
+      "high": 50771.3398,
+      "low": 50262.1211,
+      "close": 50738.8008,
+      "date": "2026-12-08"
     },
     "N225": {
-      "open": 60407.2305,
-      "high": 60737.5703,
-      "low": 59328.7617,
-      "close": 59623.3594,
-      "date": "2026-12-07"
+      "open": 59080.7812,
+      "high": 60012.3281,
+      "low": 58608.6992,
+      "close": 60012.3281,
+      "date": "2026-12-08"
     },
     "HSI": {
-      "open": 22337.25,
-      "high": 22544.3906,
-      "low": 22206.5293,
-      "close": 22351.8594,
-      "date": "2026-12-07"
+      "open": 22398.4004,
+      "high": 22612.5996,
+      "low": 22315.6309,
+      "close": 22552.7793,
+      "date": "2026-12-08"
     }
   },
   "forex": {
     "EURUSD": {
-      "open": 1.0821,
-      "high": 1.0877,
-      "low": 1.0817,
-      "close": 1.0822,
-      "date": "2026-12-07"
+      "open": 1.0873,
+      "high": 1.0878,
+      "low": 1.0837,
+      "close": 1.0871,
+      "date": "2026-12-08"
     },
     "GBPUSD": {
-      "open": 1.2984,
-      "high": 1.3019,
-      "low": 1.2977,
-      "close": 1.2985,
-      "date": "2026-12-07"
+      "open": 1.2997,
+      "high": 1.3012,
+      "low": 1.298,
+      "close": 1.2998,
+      "date": "2026-12-08"
     }
   },
   "vix": {
-    "value": 22.53,
-    "change_24h_pct": -3.14,
-    "date": "2026-12-08"
+    "value": 21.64,
+    "change_24h_pct": -0.87,
+    "date": "2026-12-09"
   },
   "macro_calendar_today": [
     {
-      "time_paris": "15:30",
-      "country": "USD",
-      "indicator": "Treasury Sec Bessent Speaks",
+      "time_paris": "10:10",
+      "country": "EUR",
+      "indicator": "ECB President Lagarde Speaks",
       "consensus": "",
       "previous": "",
       "impact": "Medium"
+    },
+    {
+      "time_paris": "20:00",
+      "country": "USD",
+      "indicator": "Federal Funds Rate",
+      "consensus": "4.25%",
+      "previous": "4.00%",
+      "impact": "High"
+    },
+    {
+      "time_paris": "20:00",
+      "country": "USD",
+      "indicator": "FOMC Economic Projections",
+      "consensus": "",
+      "previous": "",
+      "impact": "High"
+    },
+    {
+      "time_paris": "20:00",
+      "country": "USD",
+      "indicator": "FOMC Statement",
+      "consensus": "",
+      "previous": "",
+      "impact": "High"
+    },
+    {
+      "time_paris": "20:30",
+      "country": "USD",
+      "indicator": "FOMC Press Conference",
+      "consensus": "",
+      "previous": "",
+      "impact": "High"
     }
   ],
   "news_bbc": [
     {
-      "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
-      "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
-      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 17:10:12 GMT"
+      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+      "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 17:57:17 GMT"
     },
     {
-      "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
-      "summary": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
-      "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 13:37:16 GMT"
+      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber attack",
+      "summary": "Other personal information including names and dates of birth have been compromised in the incident.",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 17:56:54 GMT"
     },
     {
-      "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
-      "summary": "Just 2,227 properties have had repair works completed since the government launched a remediation programme last year.",
-      "url": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 15:47:05 GMT"
+      "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+      "summary": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
+      "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 16:08:16 GMT"
     },
     {
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 16:51:37 GMT"
+      "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
+      "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
+      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 16:08:33 GMT"
     },
     {
-      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-      "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
-      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 10:17:17 GMT"
+      "title": "A resurgence for the soap that grows on trees",
+      "summary": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 00:00:08 GMT"
     },
     {
-      "title": "India to release bulk whisky held in trade tariff row",
-      "summary": "The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky.",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 11:13:22 GMT"
+      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 13:08:04 GMT"
     },
     {
-      "title": "Tories pledge to scrap stamp duty on shares for most companies",
-      "summary": "The plan received backing from the London Stock Exchange but would not initially cover the biggest companies.",
-      "url": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 12:40:14 GMT"
+      "title": "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
+      "summary": "The scandal hasn't done Abu Dhabi's reputation in the UK any good, but whether that applies more broadly is up for debate.",
+      "url": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 14:44:10 GMT"
     },
     {
-      "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-      "summary": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
-      "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 11:35:44 GMT"
+      "title": "Are you one of the millions who will get a £10 Christmas bonus?",
+      "summary": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 00:00:11 GMT"
     }
   ],
   "sources_status": {
