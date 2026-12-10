@@ -1,176 +1,168 @@
 {
-  "generated_at_utc": "2026-12-09T19:29:34.174104+00:00",
-  "generated_at_paris": "2026-12-09T20:29:34.174104+01:00",
-  "date_paris": "2026-12-09",
+  "generated_at_utc": "2026-12-10T20:35:19.573069+00:00",
+  "generated_at_paris": "2026-12-10T21:35:19.573069+01:00",
+  "date_paris": "2026-12-10",
   "indices": {
     "DAX": {
-      "open": 25913.1895,
-      "high": 25984.5391,
-      "low": 25683.1406,
-      "close": 25758.9902,
-      "date": "2026-12-08"
+      "open": 25882.1504,
+      "high": 26072.25,
+      "low": 25829.3203,
+      "close": 25975.2598,
+      "date": "2026-12-09"
     },
     "CAC": {
-      "open": 8391.54,
-      "high": 8406.46,
-      "low": 8307.9004,
-      "close": 8310.46,
-      "date": "2026-12-08"
+      "open": 8345.7002,
+      "high": 8403.7598,
+      "low": 8334.1396,
+      "close": 8375.7803,
+      "date": "2026-12-09"
     },
     "FTSE": {
-      "open": 10977.0,
-      "high": 11025.5996,
-      "low": 10930.0996,
-      "close": 10951.7002,
-      "date": "2026-12-08"
+      "open": 10951.4004,
+      "high": 11020.5996,
+      "low": 10950.7002,
+      "close": 10978.2002,
+      "date": "2026-12-09"
     },
     "SPX": {
-      "open": 7235.29,
-      "high": 7270.1001,
-      "low": 7204.8901,
-      "close": 7257.0801,
-      "date": "2026-12-08"
+      "open": 7239.3901,
+      "high": 7287.5098,
+      "low": 7157.3101,
+      "close": 7258.0698,
+      "date": "2026-12-09"
     },
     "NDX": {
-      "open": 26560.3809,
-      "high": 26785.7207,
-      "low": 26456.1699,
-      "close": 26691.3809,
-      "date": "2026-12-08"
+      "open": 26573.7109,
+      "high": 26914.2598,
+      "low": 26352.2695,
+      "close": 26852.4395,
+      "date": "2026-12-09"
     },
     "DJI": {
-      "open": 50448.9414,
-      "high": 50771.3398,
-      "low": 50262.1211,
-      "close": 50738.8008,
-      "date": "2026-12-08"
+      "open": 50634.4297,
+      "high": 50979.7188,
+      "low": 50151.3203,
+      "close": 50735.1719,
+      "date": "2026-12-09"
     },
     "N225": {
-      "open": 59080.7812,
-      "high": 60012.3281,
-      "low": 58608.6992,
-      "close": 60012.3281,
-      "date": "2026-12-08"
+      "open": 59556.1914,
+      "high": 59657.6406,
+      "low": 59111.5195,
+      "close": 59354.9883,
+      "date": "2026-12-09"
     },
     "HSI": {
-      "open": 22398.4004,
-      "high": 22612.5996,
-      "low": 22315.6309,
-      "close": 22552.7793,
-      "date": "2026-12-08"
+      "open": 22408.5996,
+      "high": 22453.0898,
+      "low": 22294.8906,
+      "close": 22443.2891,
+      "date": "2026-12-09"
     }
   },
   "forex": {
     "EURUSD": {
-      "open": 1.0873,
-      "high": 1.0878,
-      "low": 1.0837,
-      "close": 1.0871,
-      "date": "2026-12-08"
+      "open": 1.0865,
+      "high": 1.0894,
+      "low": 1.0852,
+      "close": 1.0866,
+      "date": "2026-12-09"
     },
     "GBPUSD": {
-      "open": 1.2997,
-      "high": 1.3012,
-      "low": 1.298,
-      "close": 1.2998,
-      "date": "2026-12-08"
+      "open": 1.3014,
+      "high": 1.3062,
+      "low": 1.3002,
+      "close": 1.3016,
+      "date": "2026-12-09"
     }
   },
   "vix": {
-    "value": 22.52,
-    "change_24h_pct": 3.16,
-    "date": "2026-12-09"
+    "value": 25.96,
+    "change_24h_pct": 25.23,
+    "date": "2026-12-10"
   },
   "macro_calendar_today": [
     {
-      "time_paris": "10:10",
-      "country": "EUR",
-      "indicator": "ECB President Lagarde Speaks",
-      "consensus": "",
-      "previous": "",
-      "impact": "Medium"
-    },
-    {
-      "time_paris": "20:00",
+      "time_paris": "14:30",
       "country": "USD",
-      "indicator": "Federal Funds Rate",
-      "consensus": "4.25%",
-      "previous": "4.00%",
+      "indicator": "Core CPI m/m",
+      "consensus": "0.2%",
+      "previous": "0.3%",
       "impact": "High"
     },
     {
-      "time_paris": "20:00",
+      "time_paris": "14:30",
       "country": "USD",
-      "indicator": "FOMC Economic Projections",
-      "consensus": "",
-      "previous": "",
+      "indicator": "Core CPI y/y",
+      "consensus": "2.9%",
+      "previous": "2.6%",
       "impact": "High"
     },
     {
-      "time_paris": "20:00",
+      "time_paris": "14:30",
       "country": "USD",
-      "indicator": "FOMC Statement",
-      "consensus": "",
-      "previous": "",
+      "indicator": "CPI m/m",
+      "consensus": "-0.1%",
+      "previous": "0.4%",
       "impact": "High"
     },
     {
-      "time_paris": "20:30",
+      "time_paris": "14:30",
       "country": "USD",
-      "indicator": "FOMC Press Conference",
-      "consensus": "",
-      "previous": "",
+      "indicator": "CPI y/y",
+      "consensus": "3.7%",
+      "previous": "3.7%",
       "impact": "High"
     }
   ],
   "news_bbc": [
     {
-      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
-      "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 19:05:08 GMT"
+      "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
+      "summary": "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar.",
+      "url": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 10 Dec 2026 14:17:21 GMT"
     },
     {
-      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
-      "summary": "Other personal information including names and dates of birth was compromised in the incident.",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 19:19:54 GMT"
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
+      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 10 Dec 2026 10:10:25 GMT"
     },
     {
-      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-      "summary": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
-      "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 17:45:48 GMT"
+      "title": "Royal Mail six-day delivery duty may need to change, regulator says",
+      "summary": "Royal Mail must currently deliver letters to UK addresses six days a week under its  Universal Service Obligation.",
+      "url": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 10 Dec 2026 12:48:14 GMT"
     },
     {
-      "title": "UK government drops JCB from event after claims it sold diggers to Russia",
-      "summary": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
-      "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 16:08:16 GMT"
+      "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+      "summary": "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.",
+      "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 10 Dec 2026 13:26:22 GMT"
     },
     {
-      "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
-      "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
-      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 19:28:25 GMT"
+      "title": "A £17 foundation bought online left a burning rash. Here's how to spot fake make-up",
+      "summary": "Giorgia Aloi details the skin reaction her mother got from a counterfeit foundation and experts share tips on how to spot the fakes.",
+      "url": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 10 Dec 2026 12:03:26 GMT"
     },
     {
-      "title": "A resurgence for the soap that grows on trees",
-      "summary": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
-      "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 00:00:08 GMT"
+      "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+      "summary": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing.",
+      "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 10 Dec 2026 00:00:10 GMT"
     },
     {
-      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 13:08:04 GMT"
+      "title": "US inflation steady at 3.7% - here's what is happening with prices",
+      "summary": "US inflation eased slightly in November due to lower petrol prices.",
+      "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 10 Dec 2026 14:37:50 GMT"
     },
     {
-      "title": "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
-      "summary": "The scandal hasn't done Abu Dhabi's reputation in the UK any good, but whether that applies more broadly is up for debate.",
-      "url": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 14:44:10 GMT"
+      "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+      "summary": "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May.",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 10 Dec 2026 08:18:07 GMT"
     }
   ],
   "sources_status": {
