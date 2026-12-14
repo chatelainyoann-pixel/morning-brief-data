@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-14T21:58:38.542492+00:00",
-  "generated_at_paris": "2026-12-14T22:58:38.542492+01:00",
-  "date_paris": "2026-12-14",
+  "generated_at_utc": "2026-12-14T23:35:30.411708+00:00",
+  "generated_at_paris": "2026-12-15T00:35:30.411708+01:00",
+  "date_paris": "2026-12-15",
   "indices": {
     "DAX": {
       "open": 25114.2891,
@@ -81,7 +81,40 @@
     "change_24h_pct": 5.85,
     "date": "2026-12-14"
   },
-  "macro_calendar_today": [],
+  "macro_calendar_today": [
+    {
+      "time_paris": "08:00",
+      "country": "GBP",
+      "indicator": "Unemployment Rate",
+      "consensus": "4.6%",
+      "previous": "4.6%",
+      "impact": "High"
+    },
+    {
+      "time_paris": "08:00",
+      "country": "GBP",
+      "indicator": "Average Earnings Index 3m/y",
+      "consensus": "3.4%",
+      "previous": "3.6%",
+      "impact": "Medium"
+    },
+    {
+      "time_paris": "14:30",
+      "country": "USD",
+      "indicator": "Core PPI m/m",
+      "consensus": "0.2%",
+      "previous": "0.3%",
+      "impact": "High"
+    },
+    {
+      "time_paris": "14:30",
+      "country": "USD",
+      "indicator": "PPI m/m",
+      "consensus": "-0.1%",
+      "previous": "0.3%",
+      "impact": "High"
+    }
+  ],
   "news_bbc": [
     {
       "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
@@ -138,7 +171,7 @@
     "yfinance_forex_ok_count": 2,
     "yfinance_forex_total": 2,
     "yfinance_vix_ok": true,
-    "ff_macro_calendar_ok": false,
+    "ff_macro_calendar_ok": true,
     "bbc_news_ok": true
   }
 }
