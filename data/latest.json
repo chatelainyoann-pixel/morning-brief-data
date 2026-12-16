@@ -1,168 +1,208 @@
 {
-  "generated_at_utc": "2026-12-14T23:35:30.411708+00:00",
-  "generated_at_paris": "2026-12-15T00:35:30.411708+01:00",
-  "date_paris": "2026-12-15",
+  "generated_at_utc": "2026-12-16T00:55:30.800313+00:00",
+  "generated_at_paris": "2026-12-16T01:55:30.800313+01:00",
+  "date_paris": "2026-12-16",
   "indices": {
     "DAX": {
-      "open": 25114.2891,
-      "high": 25317.9199,
-      "low": 24890.7695,
-      "close": 25315.5996,
-      "date": "2026-12-11"
+      "open": 25366.1699,
+      "high": 25470.6992,
+      "low": 25274.0508,
+      "close": 25358.3203,
+      "date": "2026-12-14"
     },
     "CAC": {
-      "open": 8135.6299,
-      "high": 8230.29,
-      "low": 8086.2998,
-      "close": 8230.29,
-      "date": "2026-12-11"
+      "open": 8231.5498,
+      "high": 8277.5195,
+      "low": 8216.0801,
+      "close": 8216.0801,
+      "date": "2026-12-14"
     },
     "FTSE": {
-      "open": 10877.2002,
-      "high": 10877.4004,
-      "low": 10665.5996,
-      "close": 10790.9004,
-      "date": "2026-12-11"
+      "open": 10791.7002,
+      "high": 10823.2002,
+      "low": 10757.7002,
+      "close": 10757.7002,
+      "date": "2026-12-14"
     },
     "SPX": {
-      "open": 7035.73,
-      "high": 7124.7402,
-      "low": 7029.1299,
-      "close": 7066.1699,
-      "date": "2026-12-11"
+      "open": 7019.0801,
+      "high": 7025.1401,
+      "low": 6893.3198,
+      "close": 6893.46,
+      "date": "2026-12-15"
     },
     "NDX": {
-      "open": 26015.5098,
-      "high": 26496.6094,
-      "low": 25946.8301,
-      "close": 26312.8496,
-      "date": "2026-12-11"
+      "open": 26196.8242,
+      "high": 26245.0195,
+      "low": 25725.8594,
+      "close": 25728.4785,
+      "date": "2026-12-15"
     },
     "DJI": {
-      "open": 48968.9492,
-      "high": 49501.7617,
-      "low": 48968.9492,
-      "close": 48993.8789,
-      "date": "2026-12-11"
+      "open": 48584.1992,
+      "high": 48714.0508,
+      "low": 47706.9219,
+      "close": 47713.5117,
+      "date": "2026-12-15"
     },
     "N225": {
-      "open": 58816.4219,
-      "high": 58869.9102,
-      "low": 57559.8281,
-      "close": 57564.6094,
-      "date": "2026-12-11"
+      "open": 58118.8984,
+      "high": 59053.5898,
+      "low": 58075.4414,
+      "close": 58683.5586,
+      "date": "2026-12-14"
     },
     "HSI": {
-      "open": 22044.1191,
-      "high": 22278.2402,
-      "low": 21892.9902,
-      "close": 22227.4102,
-      "date": "2026-12-11"
+      "open": 22388.1699,
+      "high": 22391.3203,
+      "low": 22231.6504,
+      "close": 22332.3691,
+      "date": "2026-12-14"
     }
   },
   "forex": {
     "EURUSD": {
-      "open": 1.0767,
-      "high": 1.0848,
-      "low": 1.0765,
-      "close": 1.0762,
-      "date": "2026-12-11"
+      "open": 1.0743,
+      "high": 1.0764,
+      "low": 1.0723,
+      "close": 1.0743,
+      "date": "2026-12-15"
     },
     "GBPUSD": {
-      "open": 1.2913,
-      "high": 1.2973,
-      "low": 1.2897,
-      "close": 1.2908,
-      "date": "2026-12-11"
+      "open": 1.2849,
+      "high": 1.2849,
+      "low": 1.2812,
+      "close": 1.2849,
+      "date": "2026-12-15"
     }
   },
   "vix": {
-    "value": 24.61,
-    "change_24h_pct": 5.85,
-    "date": "2026-12-14"
+    "value": 25.4,
+    "change_24h_pct": 3.21,
+    "date": "2026-12-15"
   },
   "macro_calendar_today": [
     {
       "time_paris": "08:00",
       "country": "GBP",
-      "indicator": "Unemployment Rate",
-      "consensus": "4.6%",
-      "previous": "4.6%",
+      "indicator": "CPI y/y",
+      "consensus": "3.7%",
+      "previous": "3.6%",
       "impact": "High"
     },
     {
-      "time_paris": "08:00",
+      "time_paris": "09:15",
+      "country": "EUR",
+      "indicator": "French Flash Manufacturing PMI",
+      "consensus": "47.9",
+      "previous": "47.9",
+      "impact": "Medium"
+    },
+    {
+      "time_paris": "09:15",
+      "country": "EUR",
+      "indicator": "French Flash Services PMI",
+      "consensus": "48.1",
+      "previous": "46.6",
+      "impact": "Medium"
+    },
+    {
+      "time_paris": "09:30",
+      "country": "EUR",
+      "indicator": "German Flash Manufacturing PMI",
+      "consensus": "54.8",
+      "previous": "55.0",
+      "impact": "Medium"
+    },
+    {
+      "time_paris": "09:30",
+      "country": "EUR",
+      "indicator": "German Flash Services PMI",
+      "consensus": "54.6",
+      "previous": "54.0",
+      "impact": "Medium"
+    },
+    {
+      "time_paris": "10:30",
       "country": "GBP",
-      "indicator": "Average Earnings Index 3m/y",
-      "consensus": "3.4%",
-      "previous": "3.6%",
+      "indicator": "Flash Manufacturing PMI",
+      "consensus": "52.9",
+      "previous": "52.7",
+      "impact": "Medium"
+    },
+    {
+      "time_paris": "10:30",
+      "country": "GBP",
+      "indicator": "Flash Services PMI",
+      "consensus": "53.0",
+      "previous": "52.0",
       "impact": "Medium"
     },
     {
       "time_paris": "14:30",
       "country": "USD",
-      "indicator": "Core PPI m/m",
-      "consensus": "0.2%",
-      "previous": "0.3%",
+      "indicator": "Core Retail Sales m/m",
+      "consensus": "-0.1%",
+      "previous": "0.6%",
       "impact": "High"
     },
     {
       "time_paris": "14:30",
       "country": "USD",
-      "indicator": "PPI m/m",
-      "consensus": "-0.1%",
-      "previous": "0.3%",
+      "indicator": "Retail Sales m/m",
+      "consensus": "0.0%",
+      "previous": "0.2%",
       "impact": "High"
     }
   ],
   "news_bbc": [
     {
-      "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
-      "summary": "The firm says it has \"identified a security incident\" and is contacting affected customers.",
-      "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 14 Dec 2026 17:52:09 GMT"
+      "title": "Tesco plans grocery deliveries by drone",
+      "summary": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
+      "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 16 Dec 2026 00:16:03 GMT"
     },
     {
-      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-      "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
-      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 14 Dec 2026 12:31:22 GMT"
+      "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+      "summary": "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 15 Dec 2026 13:07:23 GMT"
     },
     {
-      "title": "Trade wars, real wars and the economics of the G20",
-      "summary": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
-      "url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 14 Dec 2026 15:44:55 GMT"
+      "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+      "summary": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
+      "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 15 Dec 2026 16:46:39 GMT"
     },
     {
-      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-      "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
-      "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 14 Dec 2026 12:53:07 GMT"
+      "title": "Pay growth fails to outstrip price rises for first time in more than three years",
+      "summary": "Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.",
+      "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 15 Dec 2026 08:44:20 GMT"
     },
     {
-      "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
-      "summary": "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.",
-      "url": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 13 Dec 2026 00:03:30 GMT"
+      "title": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
+      "summary": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.",
+      "url": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 15 Dec 2026 15:14:24 GMT"
     },
     {
-      "title": "Should I ask my family to pay towards Christmas dinner?",
-      "summary": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
-      "url": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 14 Dec 2026 00:01:45 GMT"
+      "title": "Will the Nvidia scandal help rival chip makers?",
+      "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+      "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 15 Dec 2026 00:03:13 GMT"
     },
     {
-      "title": "Anthropic boss says 'we don't know how' AI models work",
-      "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
-      "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 14 Dec 2026 04:45:19 GMT"
+      "title": "Tesla's self-driving system approved for whole of EU",
+      "summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
+      "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 15 Dec 2026 14:06:38 GMT"
     },
     {
-      "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
-      "summary": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
-      "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 13 Dec 2026 00:27:57 GMT"
+      "title": "Water firms to cut bills by £209m over poor performance, Ofwat says",
+      "summary": "Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat.",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 15 Dec 2026 13:46:54 GMT"
     }
   ],
   "sources_status": {
