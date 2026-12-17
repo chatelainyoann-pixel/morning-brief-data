@@ -1,208 +1,200 @@
 {
-  "generated_at_utc": "2026-12-16T16:21:01.214931+00:00",
-  "generated_at_paris": "2026-12-16T17:21:01.214931+01:00",
-  "date_paris": "2026-12-16",
+  "generated_at_utc": "2026-12-17T11:26:59.951604+00:00",
+  "generated_at_paris": "2026-12-17T12:26:59.951604+01:00",
+  "date_paris": "2026-12-17",
   "indices": {
     "DAX": {
-      "open": 25320.8691,
-      "high": 25345.3809,
-      "low": 25079.0,
-      "close": 25141.7695,
-      "date": "2026-12-15"
+      "open": 25048.4707,
+      "high": 25054.2305,
+      "low": 24778.3906,
+      "close": 24823.3691,
+      "date": "2026-12-16"
     },
     "CAC": {
-      "open": 8198.0098,
-      "high": 8209.7402,
-      "low": 8102.02,
-      "close": 8124.02,
-      "date": "2026-12-15"
+      "open": 8060.8301,
+      "high": 8075.4502,
+      "low": 8002.4399,
+      "close": 8012.9502,
+      "date": "2026-12-16"
     },
     "FTSE": {
-      "open": 10758.5,
-      "high": 10762.5,
-      "low": 10593.0,
-      "close": 10604.9004,
-      "date": "2026-12-15"
+      "open": 10606.2998,
+      "high": 10606.9004,
+      "low": 10472.7002,
+      "close": 10496.5996,
+      "date": "2026-12-16"
     },
     "SPX": {
-      "open": 7019.0801,
-      "high": 7025.1401,
-      "low": 6893.3198,
-      "close": 6893.46,
-      "date": "2026-12-15"
+      "open": 6929.5098,
+      "high": 6993.77,
+      "low": 6885.9102,
+      "close": 6974.0801,
+      "date": "2026-12-16"
     },
     "NDX": {
-      "open": 26196.8203,
-      "high": 26245.0195,
-      "low": 25725.8594,
-      "close": 25728.4805,
-      "date": "2026-12-15"
+      "open": 26119.0996,
+      "high": 26359.2891,
+      "low": 25786.4805,
+      "close": 26252.6797,
+      "date": "2026-12-16"
     },
     "DJI": {
-      "open": 48584.1992,
-      "high": 48714.0508,
-      "low": 47706.9219,
-      "close": 47713.5117,
-      "date": "2026-12-15"
+      "open": 47767.6406,
+      "high": 48094.7812,
+      "low": 47513.9688,
+      "close": 47916.4219,
+      "date": "2026-12-16"
     },
     "N225": {
-      "open": 58363.0,
-      "high": 58497.5117,
-      "low": 57990.3281,
-      "close": 58198.2109,
-      "date": "2026-12-15"
+      "open": 57486.6719,
+      "high": 58375.6289,
+      "low": 56803.6289,
+      "close": 58033.1094,
+      "date": "2026-12-16"
     },
     "HSI": {
-      "open": 22050.1699,
-      "high": 22167.5703,
-      "low": 22010.5605,
-      "close": 22126.3594,
-      "date": "2026-12-15"
+      "open": 21807.9805,
+      "high": 22004.5996,
+      "low": 21714.3691,
+      "close": 21956.8105,
+      "date": "2026-12-16"
     }
   },
   "forex": {
     "EURUSD": {
-      "open": 1.0743,
-      "high": 1.0764,
-      "low": 1.0723,
-      "close": 1.0743,
-      "date": "2026-12-15"
+      "open": 1.076,
+      "high": 1.0765,
+      "low": 1.0673,
+      "close": 1.076,
+      "date": "2026-12-16"
     },
     "GBPUSD": {
-      "open": 1.2849,
-      "high": 1.2849,
-      "low": 1.2812,
-      "close": 1.2849,
-      "date": "2026-12-15"
+      "open": 1.2838,
+      "high": 1.2843,
+      "low": 1.2729,
+      "close": 1.2841,
+      "date": "2026-12-16"
     }
   },
   "vix": {
-    "value": 25.19,
-    "change_24h_pct": -0.83,
-    "date": "2026-12-16"
+    "value": 21.98,
+    "change_24h_pct": -7.53,
+    "date": "2026-12-17"
   },
   "macro_calendar_today": [
     {
-      "time_paris": "08:00",
+      "time_paris": "12:15",
+      "country": "EUR",
+      "indicator": "EU Economic Summit",
+      "consensus": "",
+      "previous": "",
+      "impact": "Medium"
+    },
+    {
+      "time_paris": "13:00",
       "country": "GBP",
-      "indicator": "CPI y/y",
-      "consensus": "3.7%",
-      "previous": "3.6%",
+      "indicator": "Monetary Policy Summary",
+      "consensus": "",
+      "previous": "",
       "impact": "High"
     },
     {
-      "time_paris": "09:15",
-      "country": "EUR",
-      "indicator": "French Flash Manufacturing PMI",
-      "consensus": "47.9",
-      "previous": "47.9",
-      "impact": "Medium"
-    },
-    {
-      "time_paris": "09:15",
-      "country": "EUR",
-      "indicator": "French Flash Services PMI",
-      "consensus": "48.1",
-      "previous": "46.6",
-      "impact": "Medium"
-    },
-    {
-      "time_paris": "09:30",
-      "country": "EUR",
-      "indicator": "German Flash Manufacturing PMI",
-      "consensus": "54.8",
-      "previous": "55.0",
-      "impact": "Medium"
-    },
-    {
-      "time_paris": "09:30",
-      "country": "EUR",
-      "indicator": "German Flash Services PMI",
-      "consensus": "54.6",
-      "previous": "54.0",
-      "impact": "Medium"
-    },
-    {
-      "time_paris": "10:30",
+      "time_paris": "13:00",
       "country": "GBP",
-      "indicator": "Flash Manufacturing PMI",
-      "consensus": "52.9",
-      "previous": "52.7",
-      "impact": "Medium"
+      "indicator": "MPC Official Bank Rate Votes",
+      "consensus": "5-0-4",
+      "previous": "9-0-0",
+      "impact": "High"
     },
     {
-      "time_paris": "10:30",
+      "time_paris": "13:00",
       "country": "GBP",
-      "indicator": "Flash Services PMI",
-      "consensus": "53.0",
-      "previous": "52.0",
-      "impact": "Medium"
+      "indicator": "Official Bank Rate",
+      "consensus": "4.25%",
+      "previous": "4.00%",
+      "impact": "High"
     },
     {
-      "time_paris": "14:30",
-      "country": "USD",
-      "indicator": "Core Retail Sales m/m",
-      "consensus": "-0.1%",
-      "previous": "0.6%",
+      "time_paris": "14:15",
+      "country": "EUR",
+      "indicator": "Main Refinancing Rate",
+      "consensus": "2.90%",
+      "previous": "2.65%",
+      "impact": "High"
+    },
+    {
+      "time_paris": "14:15",
+      "country": "EUR",
+      "indicator": "Monetary Policy Statement",
+      "consensus": "",
+      "previous": "",
       "impact": "High"
     },
     {
       "time_paris": "14:30",
       "country": "USD",
-      "indicator": "Retail Sales m/m",
-      "consensus": "0.0%",
-      "previous": "0.2%",
+      "indicator": "Philly Fed Manufacturing Index",
+      "consensus": "12.3",
+      "previous": "6.3",
+      "impact": "Medium"
+    },
+    {
+      "time_paris": "14:45",
+      "country": "EUR",
+      "indicator": "ECB Press Conference",
+      "consensus": "",
+      "previous": "",
       "impact": "High"
     }
   ],
   "news_bbc": [
     {
-      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-      "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
-      "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 09:11:30 GMT"
+      "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+      "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 11:10:50 GMT"
     },
     {
-      "title": "What is happening to UK prices?",
-      "summary": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
-      "url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 12:28:25 GMT"
+      "title": "Interest rate vote on knife-edge ahead of decision",
+      "summary": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 00:07:29 GMT"
     },
     {
-      "title": "Travelodge criticised for ending bookings for rough sleepers",
-      "summary": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
-      "url": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 14:12:01 GMT"
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+      "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 00:18:13 GMT"
     },
     {
-      "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-      "summary": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
-      "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 12:01:59 GMT"
+      "title": "How Trump's tariffs are reshaping Irish whiskey sales",
+      "summary": "Irish whiskey has been a global success story over the past decade but the industry is now dealing with tougher times.",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 00:01:02 GMT"
     },
     {
-      "title": "Government to propose £150 fee on all households to fund BBC",
-      "summary": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
-      "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 09:09:25 GMT"
+      "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+      "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
+      "url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 11:14:11 GMT"
     },
     {
-      "title": "Will the Nvidia scandal help rival chip makers?",
-      "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
-      "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 15 Dec 2026 00:03:13 GMT"
+      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+      "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 06:22:05 GMT"
     },
     {
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
-      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 14:30:12 GMT"
+      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+      "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+      "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 03:28:01 GMT"
     },
     {
-      "title": "Why cyber hacking is helping revive technology many thought obsolete",
-      "summary": "A family business is helping Kodak's return to the international microfilm market.",
-      "url": "https://www.bbc.co.uk/news/articles/c8vg2xz9lwz0o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 12:39:36 GMT"
+      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+      "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+      "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 16 Dec 2026 21:15:58 GMT"
     }
   ],
   "sources_status": {
