@@ -1,87 +1,95 @@
 {
-  "generated_at_utc": "2026-12-17T11:57:39.019488+00:00",
-  "generated_at_paris": "2026-12-17T12:57:39.019488+01:00",
-  "date_paris": "2026-12-17",
+  "generated_at_utc": "2026-12-18T10:56:42.872801+00:00",
+  "generated_at_paris": "2026-12-18T11:56:42.872801+01:00",
+  "date_paris": "2026-12-18",
   "indices": {
     "DAX": {
-      "open": 25048.4707,
-      "high": 25054.2305,
-      "low": 24778.3906,
-      "close": 24823.3691,
-      "date": "2026-12-16"
+      "open": 25056.8398,
+      "high": 25196.8496,
+      "low": 25003.9004,
+      "close": 25175.5098,
+      "date": "2026-12-17"
     },
     "CAC": {
-      "open": 8060.8301,
-      "high": 8075.4502,
-      "low": 8002.4399,
-      "close": 8012.9502,
-      "date": "2026-12-16"
+      "open": 8049.8799,
+      "high": 8082.4702,
+      "low": 8028.0698,
+      "close": 8074.4502,
+      "date": "2026-12-17"
     },
     "FTSE": {
-      "open": 10606.2998,
-      "high": 10606.9004,
-      "low": 10472.7002,
-      "close": 10496.5996,
-      "date": "2026-12-16"
+      "open": 10496.0996,
+      "high": 10600.7998,
+      "low": 10494.2002,
+      "close": 10596.2998,
+      "date": "2026-12-17"
     },
     "SPX": {
-      "open": 6929.5098,
-      "high": 6993.77,
-      "low": 6885.9102,
-      "close": 6974.0801,
-      "date": "2026-12-16"
+      "open": 7055.4702,
+      "high": 7198.5,
+      "low": 7055.4702,
+      "close": 7196.6001,
+      "date": "2026-12-17"
     },
     "NDX": {
-      "open": 26119.0996,
-      "high": 26359.2891,
-      "low": 25786.4805,
-      "close": 26252.6797,
-      "date": "2026-12-16"
+      "open": 26744.6094,
+      "high": 27411.2793,
+      "low": 26715.6602,
+      "close": 27406.2891,
+      "date": "2026-12-17"
     },
     "DJI": {
-      "open": 47767.6406,
-      "high": 48094.7812,
-      "low": 47513.9688,
-      "close": 47916.4219,
-      "date": "2026-12-16"
+      "open": 48230.2695,
+      "high": 48985.3008,
+      "low": 48154.6719,
+      "close": 48973.7891,
+      "date": "2026-12-17"
     },
     "N225": {
-      "open": 57486.6719,
-      "high": 58375.6289,
-      "low": 56803.6289,
-      "close": 58033.1094,
-      "date": "2026-12-16"
+      "open": 58525.8203,
+      "high": 59765.9609,
+      "low": 58485.1484,
+      "close": 59765.9609,
+      "date": "2026-12-17"
     },
     "HSI": {
-      "open": 21807.9805,
-      "high": 22004.5996,
-      "low": 21714.3691,
-      "close": 21956.8105,
-      "date": "2026-12-16"
+      "open": 21842.3008,
+      "high": 21928.1797,
+      "low": 21757.25,
+      "close": 21872.6699,
+      "date": "2026-12-17"
     }
   },
   "forex": {
     "EURUSD": {
-      "open": 1.076,
-      "high": 1.0765,
-      "low": 1.0673,
-      "close": 1.076,
-      "date": "2026-12-16"
+      "open": 1.0672,
+      "high": 1.0722,
+      "low": 1.0668,
+      "close": 1.0672,
+      "date": "2026-12-17"
     },
     "GBPUSD": {
-      "open": 1.2838,
-      "high": 1.2843,
-      "low": 1.2729,
-      "close": 1.2841,
-      "date": "2026-12-16"
+      "open": 1.2761,
+      "high": 1.2794,
+      "low": 1.2723,
+      "close": 1.276,
+      "date": "2026-12-17"
     }
   },
   "vix": {
-    "value": 22.18,
-    "change_24h_pct": -6.69,
-    "date": "2026-12-17"
+    "value": 20.82,
+    "change_24h_pct": 2.16,
+    "date": "2026-12-18"
   },
   "macro_calendar_today": [
+    {
+      "time_paris": "08:00",
+      "country": "GBP",
+      "indicator": "Retail Sales m/m",
+      "consensus": "-0.3%",
+      "previous": "0.7%",
+      "impact": "Medium"
+    },
     {
       "time_paris": "12:15",
       "country": "EUR",
@@ -91,110 +99,70 @@
       "impact": "Medium"
     },
     {
-      "time_paris": "13:00",
-      "country": "GBP",
-      "indicator": "Monetary Policy Summary",
-      "consensus": "",
-      "previous": "",
-      "impact": "High"
-    },
-    {
-      "time_paris": "13:00",
-      "country": "GBP",
-      "indicator": "MPC Official Bank Rate Votes",
-      "consensus": "5-0-4",
-      "previous": "9-0-0",
-      "impact": "High"
-    },
-    {
-      "time_paris": "13:00",
-      "country": "GBP",
-      "indicator": "Official Bank Rate",
-      "consensus": "4.25%",
-      "previous": "4.00%",
-      "impact": "High"
-    },
-    {
-      "time_paris": "14:15",
-      "country": "EUR",
-      "indicator": "Main Refinancing Rate",
-      "consensus": "2.90%",
-      "previous": "2.65%",
-      "impact": "High"
-    },
-    {
-      "time_paris": "14:15",
-      "country": "EUR",
-      "indicator": "Monetary Policy Statement",
-      "consensus": "",
-      "previous": "",
-      "impact": "High"
-    },
-    {
-      "time_paris": "14:30",
+      "time_paris": "16:00",
       "country": "USD",
-      "indicator": "Philly Fed Manufacturing Index",
-      "consensus": "12.3",
-      "previous": "6.3",
+      "indicator": "Revised UoM Consumer Sentiment",
+      "consensus": "55.8",
+      "previous": "55.7",
       "impact": "Medium"
     },
     {
-      "time_paris": "14:45",
-      "country": "EUR",
-      "indicator": "ECB Press Conference",
+      "time_paris": "16:00",
+      "country": "USD",
+      "indicator": "Revised UoM Inflation Expectations",
       "consensus": "",
-      "previous": "",
-      "impact": "High"
+      "previous": "3.5%",
+      "impact": "Medium"
     }
   ],
   "news_bbc": [
     {
-      "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-      "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 11:28:58 GMT"
+      "title": "Flood of console sales for GTA 6 drives up UK retail activity",
+      "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 10:28:56 GMT"
     },
     {
-      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-      "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 00:18:13 GMT"
+      "title": "Why some cyclists run red lights - and what could stop them",
+      "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 00:01:55 GMT"
     },
     {
-      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-      "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 11:56:36 GMT"
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 00:32:48 GMT"
     },
     {
-      "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-      "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
-      "url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 11:36:07 GMT"
+      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+      "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 08:12:12 GMT"
     },
     {
-      "title": "Interest rate vote on knife-edge ahead of decision",
-      "summary": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 00:07:29 GMT"
+      "title": "Crypto thefts soar past $9bn to new high, researchers say",
+      "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
+      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 02:13:28 GMT"
     },
     {
-      "title": "How Trump's tariffs are reshaping Irish whiskey sales",
-      "summary": "Irish whiskey has been a global success story over the past decade but the industry is now dealing with tougher times.",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 00:01:02 GMT"
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 00:02:50 GMT"
     },
     {
-      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-      "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 06:22:05 GMT"
+      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+      "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 07:48:21 GMT"
     },
     {
-      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-      "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
-      "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 03:28:01 GMT"
+      "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+      "summary": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
+      "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 17:26:57 GMT"
     }
   ],
   "sources_status": {
