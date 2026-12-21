@@ -1,168 +1,135 @@
 {
-  "generated_at_utc": "2026-12-18T11:39:44.629606+00:00",
-  "generated_at_paris": "2026-12-18T12:39:44.629606+01:00",
-  "date_paris": "2026-12-18",
+  "generated_at_utc": "2026-12-21T12:36:20.248050+00:00",
+  "generated_at_paris": "2026-12-21T13:36:20.248050+01:00",
+  "date_paris": "2026-12-21",
   "indices": {
     "DAX": {
-      "open": 25056.8398,
-      "high": 25196.8496,
-      "low": 25003.9004,
-      "close": 25175.5098,
-      "date": "2026-12-17"
+      "open": 25159.4805,
+      "high": 25483.4609,
+      "low": 25156.2891,
+      "close": 25464.8809,
+      "date": "2026-12-18"
     },
     "CAC": {
-      "open": 8049.8799,
-      "high": 8082.4702,
-      "low": 8028.0698,
-      "close": 8074.4502,
-      "date": "2026-12-17"
+      "open": 8072.3101,
+      "high": 8168.8999,
+      "low": 8057.04,
+      "close": 8154.3101,
+      "date": "2026-12-18"
     },
     "FTSE": {
-      "open": 10496.0996,
-      "high": 10600.7998,
-      "low": 10494.2002,
-      "close": 10596.2998,
-      "date": "2026-12-17"
+      "open": 10595.2998,
+      "high": 10712.5996,
+      "low": 10588.4004,
+      "close": 10684.7998,
+      "date": "2026-12-18"
     },
     "SPX": {
-      "open": 7055.4702,
-      "high": 7198.5,
-      "low": 7055.4702,
-      "close": 7196.6001,
-      "date": "2026-12-17"
+      "open": 7199.2598,
+      "high": 7317.1299,
+      "low": 7181.0601,
+      "close": 7301.3301,
+      "date": "2026-12-18"
     },
     "NDX": {
-      "open": 26744.6094,
-      "high": 27411.2793,
-      "low": 26715.6602,
-      "close": 27406.2891,
-      "date": "2026-12-17"
+      "open": 27336.3691,
+      "high": 27838.7891,
+      "low": 27245.5293,
+      "close": 27826.7598,
+      "date": "2026-12-18"
     },
     "DJI": {
-      "open": 48230.2695,
-      "high": 48985.3008,
-      "low": 48154.6719,
-      "close": 48973.7891,
-      "date": "2026-12-17"
+      "open": 49158.9297,
+      "high": 49850.1094,
+      "low": 49019.6289,
+      "close": 49574.6289,
+      "date": "2026-12-18"
     },
     "N225": {
-      "open": 58525.8203,
-      "high": 59765.9609,
-      "low": 58485.1484,
-      "close": 59765.9609,
-      "date": "2026-12-17"
+      "open": 60168.1289,
+      "high": 60915.4414,
+      "low": 60168.1289,
+      "close": 60482.3516,
+      "date": "2026-12-18"
     },
     "HSI": {
-      "open": 21842.3008,
-      "high": 21928.1797,
-      "low": 21757.25,
-      "close": 21872.6699,
-      "date": "2026-12-17"
+      "open": 22043.6094,
+      "high": 22194.4199,
+      "low": 21929.9297,
+      "close": 22006.6406,
+      "date": "2026-12-18"
     }
   },
   "forex": {
     "EURUSD": {
-      "open": 1.0672,
-      "high": 1.0722,
-      "low": 1.0668,
-      "close": 1.0672,
-      "date": "2026-12-17"
+      "open": 1.0733,
+      "high": 1.0747,
+      "low": 1.067,
+      "close": 1.0731,
+      "date": "2026-12-18"
     },
     "GBPUSD": {
-      "open": 1.2761,
-      "high": 1.2794,
-      "low": 1.2723,
-      "close": 1.276,
-      "date": "2026-12-17"
+      "open": 1.2791,
+      "high": 1.2817,
+      "low": 1.2766,
+      "close": 1.2792,
+      "date": "2026-12-18"
     }
   },
   "vix": {
-    "value": 20.86,
-    "change_24h_pct": 2.36,
-    "date": "2026-12-18"
+    "value": 17.54,
+    "change_24h_pct": 0.86,
+    "date": "2026-12-21"
   },
-  "macro_calendar_today": [
-    {
-      "time_paris": "08:00",
-      "country": "GBP",
-      "indicator": "Retail Sales m/m",
-      "consensus": "-0.3%",
-      "previous": "0.7%",
-      "impact": "Medium"
-    },
-    {
-      "time_paris": "12:15",
-      "country": "EUR",
-      "indicator": "EU Economic Summit",
-      "consensus": "",
-      "previous": "",
-      "impact": "Medium"
-    },
-    {
-      "time_paris": "16:00",
-      "country": "USD",
-      "indicator": "Revised UoM Consumer Sentiment",
-      "consensus": "55.8",
-      "previous": "55.7",
-      "impact": "Medium"
-    },
-    {
-      "time_paris": "16:00",
-      "country": "USD",
-      "indicator": "Revised UoM Inflation Expectations",
-      "consensus": "",
-      "previous": "3.5%",
-      "impact": "Medium"
-    }
-  ],
+  "macro_calendar_today": [],
   "news_bbc": [
     {
-      "title": "Flood of console sales for GTA 6 drives up UK retail activity",
-      "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 10:28:56 GMT"
+      "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 11:21:05 GMT"
     },
     {
-      "title": "Why some cyclists run red lights - and what could stop them",
-      "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 00:01:55 GMT"
+      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 00:43:14 GMT"
     },
     {
-      "title": "We have never seen this many cyber-attacks. This is why they're happening",
-      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 00:32:48 GMT"
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 10:22:56 GMT"
     },
     {
-      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-      "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 08:12:12 GMT"
+      "title": "'Dunesday' helps smash US box office record with $465m weekend",
+      "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+      "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 20:05:13 GMT"
     },
     {
-      "title": "Crypto thefts soar past $9bn to new high, researchers say",
-      "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
-      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 02:13:28 GMT"
+      "title": "South East Water shareholders exploring possible sale",
+      "summary": "South East Water says shareholders are exploring options and \"discussions are at an early stage\".",
+      "url": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 10:50:14 GMT"
     },
     {
-      "title": "Amazon versus Walmart – the race for faster delivery",
-      "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
-      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 00:02:50 GMT"
+      "title": "We're optimistic about the new Spanish government",
+      "summary": "Some think the new administration will be good for the economy, but others say it is too right wing.",
+      "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 00:27:51 GMT"
     },
     {
-      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-      "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 07:48:21 GMT"
+      "title": "Controversial park homes fee could be scrapped",
+      "summary": "It follows the government's review of the 10% sales fee arrangement in the park homes sector.",
+      "url": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 05:59:06 GMT"
     },
     {
-      "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
-      "summary": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
-      "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 17:26:57 GMT"
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 00:40:33 GMT"
     }
   ],
   "sources_status": {
@@ -171,7 +138,7 @@
     "yfinance_forex_ok_count": 2,
     "yfinance_forex_total": 2,
     "yfinance_vix_ok": true,
-    "ff_macro_calendar_ok": true,
+    "ff_macro_calendar_ok": false,
     "bbc_news_ok": true
   }
 }
