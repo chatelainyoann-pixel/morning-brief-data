@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-22T12:24:49.768844+00:00",
-  "generated_at_paris": "2026-12-22T13:24:49.768844+01:00",
+  "generated_at_utc": "2026-12-22T13:00:13.294493+00:00",
+  "generated_at_paris": "2026-12-22T14:00:13.294493+01:00",
   "date_paris": "2026-12-22",
   "indices": {
     "DAX": {
@@ -77,8 +77,8 @@
     }
   },
   "vix": {
-    "value": 17.74,
-    "change_24h_pct": 4.35,
+    "value": 17.7,
+    "change_24h_pct": 4.12,
     "date": "2026-12-22"
   },
   "macro_calendar_today": [
@@ -102,7 +102,7 @@
       "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
       "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 11:42:30 GMT"
+      "published": "Tue, 22 Dec 2026 12:47:12 GMT"
     },
     {
       "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
@@ -111,7 +111,7 @@
       "published": "Tue, 22 Dec 2026 10:12:07 GMT"
     },
     {
-      "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+      "title": "Roblox sued for 'empty promises' over child safety",
       "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
       "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 22 Dec 2026 11:56:42 GMT"
