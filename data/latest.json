@@ -1,135 +1,144 @@
 {
-  "generated_at_utc": "2026-12-21T13:36:56.293077+00:00",
-  "generated_at_paris": "2026-12-21T14:36:56.293077+01:00",
-  "date_paris": "2026-12-21",
+  "generated_at_utc": "2026-12-22T12:24:49.768844+00:00",
+  "generated_at_paris": "2026-12-22T13:24:49.768844+01:00",
+  "date_paris": "2026-12-22",
   "indices": {
     "DAX": {
-      "open": 25159.4805,
-      "high": 25483.4609,
-      "low": 25156.2891,
-      "close": 25464.8809,
-      "date": "2026-12-18"
+      "open": 25682.2793,
+      "high": 25809.0,
+      "low": 25619.5703,
+      "close": 25786.9707,
+      "date": "2026-12-21"
     },
     "CAC": {
-      "open": 8072.3101,
-      "high": 8168.8999,
-      "low": 8057.04,
-      "close": 8154.3101,
-      "date": "2026-12-18"
+      "open": 8172.6001,
+      "high": 8230.29,
+      "low": 8172.1699,
+      "close": 8221.5596,
+      "date": "2026-12-21"
     },
     "FTSE": {
-      "open": 10595.2998,
-      "high": 10712.5996,
-      "low": 10588.4004,
-      "close": 10684.7998,
-      "date": "2026-12-18"
+      "open": 10685.2002,
+      "high": 10753.5,
+      "low": 10661.4004,
+      "close": 10753.5,
+      "date": "2026-12-21"
     },
     "SPX": {
-      "open": 7199.2598,
-      "high": 7317.1299,
-      "low": 7181.0601,
-      "close": 7301.3301,
-      "date": "2026-12-18"
+      "open": 7345.25,
+      "high": 7366.6699,
+      "low": 7316.6201,
+      "close": 7349.1602,
+      "date": "2026-12-21"
     },
     "NDX": {
-      "open": 27336.3691,
-      "high": 27838.7891,
-      "low": 27245.5293,
-      "close": 27826.7598,
-      "date": "2026-12-18"
+      "open": 27916.1699,
+      "high": 28038.5996,
+      "low": 27682.3105,
+      "close": 27897.9199,
+      "date": "2026-12-21"
     },
     "DJI": {
-      "open": 49158.9297,
-      "high": 49850.1094,
-      "low": 49019.6289,
-      "close": 49574.6289,
-      "date": "2026-12-18"
+      "open": 49717.3281,
+      "high": 49931.8203,
+      "low": 49654.3906,
+      "close": 49799.8281,
+      "date": "2026-12-21"
     },
     "N225": {
-      "open": 60168.1289,
-      "high": 60915.4414,
-      "low": 60168.1289,
-      "close": 60482.3516,
-      "date": "2026-12-18"
+      "open": 61055.4609,
+      "high": 61632.0586,
+      "low": 60858.9414,
+      "close": 61438.7617,
+      "date": "2026-12-21"
     },
     "HSI": {
-      "open": 22043.6094,
-      "high": 22194.4199,
-      "low": 21929.9297,
-      "close": 22006.6406,
-      "date": "2026-12-18"
+      "open": 22037.5293,
+      "high": 22242.0703,
+      "low": 22037.5293,
+      "close": 22214.8008,
+      "date": "2026-12-21"
     }
   },
   "forex": {
     "EURUSD": {
-      "open": 1.0733,
-      "high": 1.0747,
-      "low": 1.067,
-      "close": 1.0731,
-      "date": "2026-12-18"
+      "open": 1.0678,
+      "high": 1.072,
+      "low": 1.0671,
+      "close": 1.0681,
+      "date": "2026-12-21"
     },
     "GBPUSD": {
-      "open": 1.2791,
-      "high": 1.2817,
-      "low": 1.2766,
-      "close": 1.2792,
-      "date": "2026-12-18"
+      "open": 1.278,
+      "high": 1.2802,
+      "low": 1.2759,
+      "close": 1.2783,
+      "date": "2026-12-21"
     }
   },
   "vix": {
-    "value": 17.35,
-    "change_24h_pct": -0.23,
-    "date": "2026-12-21"
+    "value": 17.74,
+    "change_24h_pct": 4.35,
+    "date": "2026-12-22"
   },
-  "macro_calendar_today": [],
+  "macro_calendar_today": [
+    {
+      "time_paris": "16:00",
+      "country": "USD",
+      "indicator": "CB Consumer Confidence",
+      "consensus": "101.6",
+      "previous": "103.3",
+      "impact": "Medium"
+    }
+  ],
   "news_bbc": [
     {
-      "title": "China threatens 'measures' against US laws to restrict AI chip exports",
-      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 13:12:53 GMT"
+      "title": "UK government borrows less than expected in November",
+      "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+      "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 10:32:49 GMT"
     },
     {
-      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-      "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 00:43:14 GMT"
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 11:42:30 GMT"
     },
     {
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 10:22:56 GMT"
+      "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+      "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
+      "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 10:12:07 GMT"
     },
     {
-      "title": "'Dunesday' helps smash US box office record with $465m weekend",
-      "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
-      "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 20:05:13 GMT"
+      "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+      "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 11:56:42 GMT"
     },
     {
-      "title": "South East Water shareholders exploring possible sale",
-      "summary": "South East Water says shareholders are exploring options and \"discussions are at an early stage\".",
-      "url": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 10:50:14 GMT"
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 02:55:57 GMT"
     },
     {
-      "title": "We're optimistic about the new Spanish government",
-      "summary": "Some think the new administration will be good for the economy, but others say it is too right wing.",
-      "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 00:27:51 GMT"
+      "title": "'They could end up being your boss': The risks and rewards of workplace romances",
+      "summary": "Many relationships start at work, despite there being a host of emotional and professional risks.",
+      "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 00:01:13 GMT"
     },
     {
-      "title": "Controversial park homes fee could be scrapped",
-      "summary": "It follows the government's review of the 10% sales fee arrangement in the park homes sector.",
-      "url": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 05:59:06 GMT"
+      "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+      "summary": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
+      "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 07:28:17 GMT"
     },
     {
-      "title": "I asked an AI bot to make my phone calls. Here's what happened",
-      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 00:40:33 GMT"
+      "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+      "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
+      "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 03:30:59 GMT"
     }
   ],
   "sources_status": {
@@ -138,7 +147,7 @@
     "yfinance_forex_ok_count": 2,
     "yfinance_forex_total": 2,
     "yfinance_vix_ok": true,
-    "ff_macro_calendar_ok": false,
+    "ff_macro_calendar_ok": true,
     "bbc_news_ok": true
   }
 }
