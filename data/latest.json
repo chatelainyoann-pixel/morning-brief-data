@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-24T12:08:01.341829+00:00",
-  "generated_at_paris": "2026-12-24T13:08:01.341829+01:00",
+  "generated_at_utc": "2026-12-24T12:51:34.040804+00:00",
+  "generated_at_paris": "2026-12-24T13:51:34.040804+01:00",
   "date_paris": "2026-12-24",
   "indices": {
     "DAX": {
@@ -77,8 +77,8 @@
     }
   },
   "vix": {
-    "value": 15.51,
-    "change_24h_pct": -1.08,
+    "value": 15.58,
+    "change_24h_pct": -0.64,
     "date": "2026-12-24"
   },
   "macro_calendar_today": [],
@@ -88,6 +88,12 @@
       "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
       "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 24 Dec 2026 11:59:46 GMT"
+    },
+    {
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 12:32:00 GMT"
     },
     {
       "title": "US and China agree to extend trade truce by six months",
@@ -114,22 +120,16 @@
       "published": "Wed, 23 Dec 2026 09:57:01 GMT"
     },
     {
-      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 12:36:17 GMT"
-    },
-    {
       "title": "Festive 1p supermarket veg sale causes farmer fury",
       "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
       "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 22 Dec 2026 15:02:11 GMT"
     },
     {
-      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-      "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
-      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 03:03:02 GMT"
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 12:36:17 GMT"
     }
   ],
   "sources_status": {
