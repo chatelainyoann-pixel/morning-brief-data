@@ -1,118 +1,111 @@
 {
-  "generated_at_utc": "2026-12-23T12:44:56.554689+00:00",
-  "generated_at_paris": "2026-12-23T13:44:56.554689+01:00",
-  "date_paris": "2026-12-23",
+  "generated_at_utc": "2026-12-24T12:08:01.341829+00:00",
+  "generated_at_paris": "2026-12-24T13:08:01.341829+01:00",
+  "date_paris": "2026-12-24",
   "indices": {
     "DAX": {
-      "open": 25682.2793,
-      "high": 25809.0,
-      "low": 25619.5703,
-      "close": 25786.9707,
-      "date": "2026-12-21"
+      "open": 26165.75,
+      "high": 26419.6895,
+      "low": 26116.0098,
+      "close": 26305.6191,
+      "date": "2026-12-23"
     },
     "CAC": {
-      "open": 8172.6001,
-      "high": 8230.29,
-      "low": 8172.1699,
-      "close": 8221.5596,
-      "date": "2026-12-21"
+      "open": 8323.0898,
+      "high": 8378.4004,
+      "low": 8303.0801,
+      "close": 8355.6797,
+      "date": "2026-12-23"
     },
     "FTSE": {
-      "open": 10685.2002,
-      "high": 10753.5,
-      "low": 10661.4004,
-      "close": 10753.5,
-      "date": "2026-12-21"
+      "open": 10802.9004,
+      "high": 10947.9004,
+      "low": 10802.9004,
+      "close": 10907.4004,
+      "date": "2026-12-23"
     },
     "SPX": {
-      "open": NaN,
-      "high": NaN,
-      "low": NaN,
-      "close": NaN,
-      "date": "2026-12-22"
+      "open": 7316.9302,
+      "high": 7380.3101,
+      "low": 7301.8198,
+      "close": 7378.4399,
+      "date": "2026-12-23"
     },
     "NDX": {
-      "open": NaN,
-      "high": NaN,
-      "low": NaN,
-      "close": NaN,
-      "date": "2026-12-22"
+      "open": 27488.5898,
+      "high": 27879.9102,
+      "low": 27413.8203,
+      "close": 27865.0391,
+      "date": "2026-12-23"
     },
     "DJI": {
-      "open": NaN,
-      "high": NaN,
-      "low": NaN,
-      "close": NaN,
-      "date": "2026-12-22"
+      "open": 49840.1289,
+      "high": 50118.8398,
+      "low": 49794.0781,
+      "close": 50106.4609,
+      "date": "2026-12-23"
     },
     "N225": {
-      "open": 61055.4609,
-      "high": 61632.0586,
-      "low": 60858.9414,
-      "close": 61438.7617,
-      "date": "2026-12-21"
+      "open": 60842.4883,
+      "high": 60903.5195,
+      "low": 60182.4609,
+      "close": 60196.6289,
+      "date": "2026-12-23"
     },
     "HSI": {
-      "open": 22037.5293,
-      "high": 22242.0703,
-      "low": 22037.5293,
-      "close": 22214.8008,
-      "date": "2026-12-21"
+      "open": 22422.9297,
+      "high": 22858.2109,
+      "low": 22422.9297,
+      "close": 22593.4902,
+      "date": "2026-12-23"
     }
   },
   "forex": {
     "EURUSD": {
-      "open": 1.0704,
-      "high": 1.0719,
-      "low": 1.0675,
-      "close": 1.0707,
-      "date": "2026-12-22"
+      "open": 1.0703,
+      "high": 1.0705,
+      "low": 1.0665,
+      "close": 1.0703,
+      "date": "2026-12-23"
     },
     "GBPUSD": {
-      "open": 1.2777,
-      "high": 1.2811,
-      "low": 1.2744,
-      "close": 1.2778,
-      "date": "2026-12-22"
+      "open": 1.2797,
+      "high": 1.2798,
+      "low": 1.2732,
+      "close": 1.2798,
+      "date": "2026-12-23"
     }
   },
   "vix": {
-    "value": 17.24,
-    "change_24h_pct": 1.41,
-    "date": "2026-12-23"
+    "value": 15.51,
+    "change_24h_pct": -1.08,
+    "date": "2026-12-24"
   },
-  "macro_calendar_today": [
-    {
-      "time_paris": "14:30",
-      "country": "USD",
-      "indicator": "Core PCE Price Index m/m",
-      "consensus": "0.2%",
-      "previous": "0.3%",
-      "impact": "High"
-    },
-    {
-      "time_paris": "14:30",
-      "country": "USD",
-      "indicator": "Final GDP q/q",
-      "consensus": "4.3%",
-      "previous": "4.3%",
-      "impact": "High"
-    },
-    {
-      "time_paris": "14:30",
-      "country": "USD",
-      "indicator": "Final GDP Price Index q/q",
-      "consensus": "1.9%",
-      "previous": "1.9%",
-      "impact": "Medium"
-    }
-  ],
+  "macro_calendar_today": [],
   "news_bbc": [
+    {
+      "title": "Tobacco giant Imperial Brands set to leave London in £30bn takeover",
+      "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 11:59:46 GMT"
+    },
+    {
+      "title": "US and China agree to extend trade truce by six months",
+      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 04:50:47 GMT"
+    },
     {
       "title": "Pet owners given more information on vet costs as reforms kick in",
       "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
       "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 10:39:00 GMT"
+      "published": "Wed, 23 Dec 2026 15:14:00 GMT"
+    },
+    {
+      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+      "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 03:20:17 GMT"
     },
     {
       "title": "Why new US chip controls will be all but impossible to enforce",
@@ -121,10 +114,10 @@
       "published": "Wed, 23 Dec 2026 09:57:01 GMT"
     },
     {
-      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-      "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
-      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 03:03:02 GMT"
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 12:36:17 GMT"
     },
     {
       "title": "Festive 1p supermarket veg sale causes farmer fury",
@@ -133,28 +126,10 @@
       "published": "Tue, 22 Dec 2026 15:02:11 GMT"
     },
     {
-      "title": "China and EU criticise US move to restrict AI chip exports",
-      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 14:38:28 GMT"
-    },
-    {
-      "title": "Why TV prices are beating inflation",
-      "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
-      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 00:01:37 GMT"
-    },
-    {
-      "title": "UK government borrows less than expected in November",
-      "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
-      "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 10:32:49 GMT"
-    },
-    {
-      "title": "Roblox sued for 'empty promises' over child safety",
-      "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 11:56:42 GMT"
+      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+      "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 03:03:02 GMT"
     }
   ],
   "sources_status": {
@@ -163,7 +138,7 @@
     "yfinance_forex_ok_count": 2,
     "yfinance_forex_total": 2,
     "yfinance_vix_ok": true,
-    "ff_macro_calendar_ok": true,
+    "ff_macro_calendar_ok": false,
     "bbc_news_ok": true
   }
 }
