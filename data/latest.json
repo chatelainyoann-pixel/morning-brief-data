@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-24T12:51:34.040804+00:00",
-  "generated_at_paris": "2026-12-24T13:51:34.040804+01:00",
-  "date_paris": "2026-12-24",
+  "generated_at_utc": "2026-12-25T11:56:34.854383+00:00",
+  "generated_at_paris": "2026-12-25T12:56:34.854383+01:00",
+  "date_paris": "2026-12-25",
   "indices": {
     "DAX": {
       "open": 26165.75,
@@ -11,95 +11,107 @@
       "date": "2026-12-23"
     },
     "CAC": {
-      "open": 8323.0898,
-      "high": 8378.4004,
-      "low": 8303.0801,
-      "close": 8355.6797,
-      "date": "2026-12-23"
+      "open": 8372.4297,
+      "high": 8388.8398,
+      "low": 8368.0498,
+      "close": 8382.2002,
+      "date": "2026-12-24"
     },
     "FTSE": {
-      "open": 10802.9004,
-      "high": 10947.9004,
-      "low": 10802.9004,
-      "close": 10907.4004,
-      "date": "2026-12-23"
+      "open": 10906.7002,
+      "high": 10954.9004,
+      "low": 10905.0996,
+      "close": 10938.0,
+      "date": "2026-12-24"
     },
     "SPX": {
-      "open": 7316.9302,
-      "high": 7380.3101,
-      "low": 7301.8198,
-      "close": 7378.4399,
-      "date": "2026-12-23"
+      "open": 7396.3501,
+      "high": 7436.5898,
+      "low": 7393.8701,
+      "close": 7430.9302,
+      "date": "2026-12-24"
     },
     "NDX": {
-      "open": 27488.5898,
-      "high": 27879.9102,
-      "low": 27413.8203,
-      "close": 27865.0391,
-      "date": "2026-12-23"
+      "open": 27945.75,
+      "high": 28118.4492,
+      "low": 27938.3398,
+      "close": 28003.5098,
+      "date": "2026-12-24"
     },
     "DJI": {
-      "open": 49840.1289,
-      "high": 50118.8398,
-      "low": 49794.0781,
-      "close": 50106.4609,
-      "date": "2026-12-23"
+      "open": 50234.9297,
+      "high": 50554.5117,
+      "low": 50223.4688,
+      "close": 50539.1484,
+      "date": "2026-12-24"
     },
     "N225": {
-      "open": 60842.4883,
-      "high": 60903.5195,
-      "low": 60182.4609,
-      "close": 60196.6289,
-      "date": "2026-12-23"
+      "open": 60687.25,
+      "high": 61036.0195,
+      "low": 60390.5781,
+      "close": 60615.3906,
+      "date": "2026-12-24"
     },
     "HSI": {
-      "open": 22422.9297,
-      "high": 22858.2109,
-      "low": 22422.9297,
-      "close": 22593.4902,
-      "date": "2026-12-23"
+      "open": 22512.2891,
+      "high": 22697.4102,
+      "low": 22512.2891,
+      "close": 22697.4102,
+      "date": "2026-12-24"
     }
   },
   "forex": {
     "EURUSD": {
-      "open": 1.0703,
-      "high": 1.0705,
-      "low": 1.0665,
-      "close": 1.0703,
-      "date": "2026-12-23"
+      "open": 1.0673,
+      "high": 1.0719,
+      "low": 1.0673,
+      "close": 1.0675,
+      "date": "2026-12-24"
     },
     "GBPUSD": {
-      "open": 1.2797,
-      "high": 1.2798,
-      "low": 1.2732,
-      "close": 1.2798,
-      "date": "2026-12-23"
+      "open": 1.275,
+      "high": 1.2823,
+      "low": 1.275,
+      "close": 1.275,
+      "date": "2026-12-24"
     }
   },
   "vix": {
-    "value": 15.58,
-    "change_24h_pct": -0.64,
+    "value": 14.82,
+    "change_24h_pct": -5.48,
     "date": "2026-12-24"
   },
   "macro_calendar_today": [],
   "news_bbc": [
     {
-      "title": "Tobacco giant Imperial Brands set to leave London in £30bn takeover",
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
       "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
       "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 11:59:46 GMT"
+      "published": "Thu, 24 Dec 2026 15:28:06 GMT"
     },
     {
       "title": "Sale of Meta smart glasses banned in Netherlands",
       "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
       "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 12:32:00 GMT"
+      "published": "Thu, 24 Dec 2026 16:40:54 GMT"
     },
     {
       "title": "US and China agree to extend trade truce by six months",
       "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
       "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 04:50:47 GMT"
+      "published": "Thu, 24 Dec 2026 14:25:11 GMT"
+    },
+    {
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 19:16:27 GMT"
+    },
+    {
+      "title": "Giant airship company goes into administration",
+      "summary": "The company says it has been unable to secure the necessary funding to take it into production.",
+      "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 13:34:28 GMT"
     },
     {
       "title": "Pet owners given more information on vet costs as reforms kick in",
@@ -114,22 +126,10 @@
       "published": "Thu, 24 Dec 2026 03:20:17 GMT"
     },
     {
-      "title": "Why new US chip controls will be all but impossible to enforce",
-      "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
-      "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 09:57:01 GMT"
-    },
-    {
       "title": "Festive 1p supermarket veg sale causes farmer fury",
       "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
       "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 22 Dec 2026 15:02:11 GMT"
-    },
-    {
-      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 12:36:17 GMT"
     }
   ],
   "sources_status": {
