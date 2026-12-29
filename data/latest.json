@@ -1,21 +1,21 @@
 {
-  "generated_at_utc": "2026-12-28T14:53:59.427670+00:00",
-  "generated_at_paris": "2026-12-28T15:53:59.427670+01:00",
-  "date_paris": "2026-12-28",
+  "generated_at_utc": "2026-12-29T13:18:29.342957+00:00",
+  "generated_at_paris": "2026-12-29T14:18:29.342957+01:00",
+  "date_paris": "2026-12-29",
   "indices": {
     "DAX": {
-      "open": 26165.75,
-      "high": 26419.6895,
-      "low": 26116.0098,
-      "close": 26305.6191,
-      "date": "2026-12-23"
+      "open": 26343.3203,
+      "high": 26473.5703,
+      "low": 26308.4609,
+      "close": 26454.5801,
+      "date": "2026-12-28"
     },
     "CAC": {
-      "open": 8372.4297,
-      "high": 8388.8398,
-      "low": 8368.0498,
-      "close": 8382.2002,
-      "date": "2026-12-24"
+      "open": 8372.96,
+      "high": 8402.2695,
+      "low": 8372.96,
+      "close": 8401.1602,
+      "date": "2026-12-28"
     },
     "FTSE": {
       "open": 10906.7002,
@@ -25,73 +25,70 @@
       "date": "2026-12-24"
     },
     "SPX": {
-      "open": 7396.3501,
-      "high": 7436.5898,
-      "low": 7393.8701,
-      "close": 7430.9302,
-      "date": "2026-12-24"
+      "open": 7395.0,
+      "high": 7422.5498,
+      "low": 7379.1001,
+      "close": 7418.9702,
+      "date": "2026-12-28"
     },
     "NDX": {
-      "open": 27945.75,
-      "high": 28118.4492,
-      "low": 27938.3398,
-      "close": 28003.5098,
-      "date": "2026-12-24"
+      "open": 27814.0293,
+      "high": 27949.2793,
+      "low": 27651.7109,
+      "close": 27924.6309,
+      "date": "2026-12-28"
     },
     "DJI": {
-      "open": 50234.9297,
-      "high": 50554.5117,
-      "low": 50223.4688,
-      "close": 50539.1484,
-      "date": "2026-12-24"
+      "open": 50455.9414,
+      "high": 50549.6406,
+      "low": 50309.7305,
+      "close": 50481.9219,
+      "date": "2026-12-28"
     },
     "N225": {
-      "open": 60493.3594,
-      "high": 60722.8516,
-      "low": 60153.6211,
-      "close": 60245.0391,
-      "date": "2026-12-25"
+      "open": 60102.0117,
+      "high": 60344.8281,
+      "low": 59787.4492,
+      "close": 59947.2695,
+      "date": "2026-12-28"
     },
     "HSI": {
-      "open": 22512.2891,
-      "high": 22697.4102,
-      "low": 22512.2891,
-      "close": 22697.4102,
-      "date": "2026-12-24"
+      "open": 22653.6309,
+      "high": 22684.9297,
+      "low": 22330.9102,
+      "close": 22383.5508,
+      "date": "2026-12-28"
     }
   },
   "forex": {
     "EURUSD": {
-      "open": 1.0673,
-      "high": 1.0719,
-      "low": 1.0673,
-      "close": 1.0675,
-      "date": "2026-12-24"
+      "open": 1.0697,
+      "high": 1.0711,
+      "low": 1.0668,
+      "close": 1.0698,
+      "date": "2026-12-28"
     },
     "GBPUSD": {
-      "open": 1.275,
-      "high": 1.2823,
-      "low": 1.275,
-      "close": 1.275,
-      "date": "2026-12-24"
+      "open": 1.2786,
+      "high": 1.2795,
+      "low": 1.2753,
+      "close": 1.2786,
+      "date": "2026-12-28"
     }
   },
   "vix": {
-    "value": 16.92,
-    "change_24h_pct": 14.17,
-    "date": "2026-12-28"
+    "value": 15.83,
+    "change_24h_pct": 2.59,
+    "date": "2026-12-29"
   },
-  "macro_calendar_today": [
-    {
-      "time_paris": "15:30",
-      "country": "USD",
-      "indicator": "President Trump Speaks",
-      "consensus": "",
-      "previous": "",
-      "impact": "Medium"
-    }
-  ],
+  "macro_calendar_today": [],
   "news_bbc": [
+    {
+      "title": "Discounter retailer Poundstretcher on brink of administration",
+      "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+      "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 11:59:19 GMT"
+    },
     {
       "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
       "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
@@ -123,22 +120,16 @@
       "published": "Sat, 26 Dec 2026 18:08:04 GMT"
     },
     {
-      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-      "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 09:50:53 GMT"
-    },
-    {
       "title": "Historic Paris BHV department store closes after 170 years",
       "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
       "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 27 Dec 2026 16:09:39 GMT"
     },
     {
-      "title": "Record rush to court before no-fault evictions ended",
-      "summary": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 27 Dec 2026 08:03:38 GMT"
+      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 09:50:53 GMT"
     }
   ],
   "sources_status": {
@@ -147,7 +138,7 @@
     "yfinance_forex_ok_count": 2,
     "yfinance_forex_total": 2,
     "yfinance_vix_ok": true,
-    "ff_macro_calendar_ok": true,
+    "ff_macro_calendar_ok": false,
     "bbc_news_ok": true
   }
 }
