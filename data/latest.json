@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-29T13:18:29.342957+00:00",
-  "generated_at_paris": "2026-12-29T14:18:29.342957+01:00",
+  "generated_at_utc": "2026-12-29T14:01:30.934638+00:00",
+  "generated_at_paris": "2026-12-29T15:01:30.934638+01:00",
   "date_paris": "2026-12-29",
   "indices": {
     "DAX": {
@@ -77,17 +77,17 @@
     }
   },
   "vix": {
-    "value": 15.83,
-    "change_24h_pct": 2.59,
+    "value": 15.8,
+    "change_24h_pct": 2.4,
     "date": "2026-12-29"
   },
   "macro_calendar_today": [],
   "news_bbc": [
     {
-      "title": "Discounter retailer Poundstretcher on brink of administration",
+      "title": "Discount retailer Poundstretcher on brink of administration",
       "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
       "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 29 Dec 2026 11:59:19 GMT"
+      "published": "Tue, 29 Dec 2026 13:21:02 GMT"
     },
     {
       "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
