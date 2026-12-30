@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-30T12:33:34.404563+00:00",
-  "generated_at_paris": "2026-12-30T13:33:34.404563+01:00",
+  "generated_at_utc": "2026-12-30T13:14:01.117720+00:00",
+  "generated_at_paris": "2026-12-30T14:14:01.117720+01:00",
   "date_paris": "2026-12-30",
   "indices": {
     "DAX": {
@@ -77,8 +77,8 @@
     }
   },
   "vix": {
-    "value": 15.59,
-    "change_24h_pct": 0.26,
+    "value": 15.53,
+    "change_24h_pct": -0.13,
     "date": "2026-12-30"
   },
   "macro_calendar_today": [
