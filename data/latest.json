@@ -1,93 +1,120 @@
 {
-  "generated_at_utc": "2026-12-29T14:01:30.934638+00:00",
-  "generated_at_paris": "2026-12-29T15:01:30.934638+01:00",
-  "date_paris": "2026-12-29",
+  "generated_at_utc": "2026-12-30T12:33:34.404563+00:00",
+  "generated_at_paris": "2026-12-30T13:33:34.404563+01:00",
+  "date_paris": "2026-12-30",
   "indices": {
     "DAX": {
-      "open": 26343.3203,
-      "high": 26473.5703,
-      "low": 26308.4609,
-      "close": 26454.5801,
-      "date": "2026-12-28"
+      "open": 26485.7793,
+      "high": 26545.6191,
+      "low": 26434.6992,
+      "close": 26493.6406,
+      "date": "2026-12-29"
     },
     "CAC": {
-      "open": 8372.96,
-      "high": 8402.2695,
-      "low": 8372.96,
-      "close": 8401.1602,
-      "date": "2026-12-28"
+      "open": 8402.9102,
+      "high": 8416.3301,
+      "low": 8385.5703,
+      "close": 8396.0898,
+      "date": "2026-12-29"
     },
     "FTSE": {
-      "open": 10906.7002,
-      "high": 10954.9004,
-      "low": 10905.0996,
-      "close": 10938.0,
-      "date": "2026-12-24"
+      "open": 10938.5,
+      "high": 10975.5996,
+      "low": 10923.0,
+      "close": 10945.5,
+      "date": "2026-12-29"
     },
     "SPX": {
-      "open": 7395.0,
-      "high": 7422.5498,
-      "low": 7379.1001,
-      "close": 7418.9702,
-      "date": "2026-12-28"
+      "open": 7406.8501,
+      "high": 7418.0298,
+      "low": 7376.7402,
+      "close": 7393.3999,
+      "date": "2026-12-29"
     },
     "NDX": {
-      "open": 27814.0293,
-      "high": 27949.2793,
-      "low": 27651.7109,
-      "close": 27924.6309,
-      "date": "2026-12-28"
+      "open": 27864.5391,
+      "high": 27943.5,
+      "low": 27697.7598,
+      "close": 27755.7695,
+      "date": "2026-12-29"
     },
     "DJI": {
-      "open": 50455.9414,
-      "high": 50549.6406,
-      "low": 50309.7305,
-      "close": 50481.9219,
-      "date": "2026-12-28"
+      "open": 50456.1094,
+      "high": 50584.9883,
+      "low": 50344.0391,
+      "close": 50455.9414,
+      "date": "2026-12-29"
     },
     "N225": {
-      "open": 60102.0117,
-      "high": 60344.8281,
-      "low": 59787.4492,
-      "close": 59947.2695,
-      "date": "2026-12-28"
+      "open": 60295.2109,
+      "high": 60755.8086,
+      "low": 60290.5703,
+      "close": 60755.8086,
+      "date": "2026-12-29"
     },
     "HSI": {
-      "open": 22653.6309,
-      "high": 22684.9297,
-      "low": 22330.9102,
-      "close": 22383.5508,
-      "date": "2026-12-28"
+      "open": 22552.1602,
+      "high": 22645.8203,
+      "low": 22478.2891,
+      "close": 22496.0898,
+      "date": "2026-12-29"
     }
   },
   "forex": {
     "EURUSD": {
-      "open": 1.0697,
-      "high": 1.0711,
-      "low": 1.0668,
-      "close": 1.0698,
-      "date": "2026-12-28"
+      "open": 1.0673,
+      "high": 1.0691,
+      "low": 1.0637,
+      "close": 1.0676,
+      "date": "2026-12-29"
     },
     "GBPUSD": {
-      "open": 1.2786,
-      "high": 1.2795,
-      "low": 1.2753,
-      "close": 1.2786,
-      "date": "2026-12-28"
+      "open": 1.2778,
+      "high": 1.2805,
+      "low": 1.2742,
+      "close": 1.2778,
+      "date": "2026-12-29"
     }
   },
   "vix": {
-    "value": 15.8,
-    "change_24h_pct": 2.4,
-    "date": "2026-12-29"
+    "value": 15.59,
+    "change_24h_pct": 0.26,
+    "date": "2026-12-30"
   },
-  "macro_calendar_today": [],
+  "macro_calendar_today": [
+    {
+      "time_paris": "20:00",
+      "country": "USD",
+      "indicator": "FOMC Meeting Minutes",
+      "consensus": "",
+      "previous": "",
+      "impact": "High"
+    }
+  ],
   "news_bbc": [
+    {
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 10:47:35 GMT"
+    },
+    {
+      "title": "The end of the world? Why some experts are worried - and others aren't",
+      "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+      "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 01:03:49 GMT"
+    },
     {
       "title": "Discount retailer Poundstretcher on brink of administration",
       "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
       "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 29 Dec 2026 13:21:02 GMT"
+      "published": "Tue, 29 Dec 2026 16:18:28 GMT"
+    },
+    {
+      "title": "India's biggest corporate feuds that went public in 2026",
+      "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+      "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 01:40:10 GMT"
     },
     {
       "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
@@ -112,24 +139,6 @@
       "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
       "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 27 Dec 2026 19:16:26 GMT"
-    },
-    {
-      "title": "Boxing Day sales footfall down 11% year on year",
-      "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
-      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 18:08:04 GMT"
-    },
-    {
-      "title": "Historic Paris BHV department store closes after 170 years",
-      "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
-      "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 27 Dec 2026 16:09:39 GMT"
-    },
-    {
-      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-      "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 09:50:53 GMT"
     }
   ],
   "sources_status": {
@@ -138,7 +147,7 @@
     "yfinance_forex_ok_count": 2,
     "yfinance_forex_total": 2,
     "yfinance_vix_ok": true,
-    "ff_macro_calendar_ok": false,
+    "ff_macro_calendar_ok": true,
     "bbc_news_ok": true
   }
 }
