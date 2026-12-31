@@ -1,144 +1,135 @@
 {
-  "generated_at_utc": "2026-12-30T13:14:01.117720+00:00",
-  "generated_at_paris": "2026-12-30T14:14:01.117720+01:00",
-  "date_paris": "2026-12-30",
+  "generated_at_utc": "2026-12-31T12:52:43.430041+00:00",
+  "generated_at_paris": "2026-12-31T13:52:43.430041+01:00",
+  "date_paris": "2026-12-31",
   "indices": {
     "DAX": {
-      "open": 26485.7793,
-      "high": 26545.6191,
-      "low": 26434.6992,
-      "close": 26493.6406,
-      "date": "2026-12-29"
+      "open": 26541.1895,
+      "high": 26648.6992,
+      "low": 26536.9492,
+      "close": 26585.0605,
+      "date": "2026-12-30"
     },
     "CAC": {
-      "open": 8402.9102,
-      "high": 8416.3301,
-      "low": 8385.5703,
-      "close": 8396.0898,
-      "date": "2026-12-29"
+      "open": 8406.4102,
+      "high": 8420.75,
+      "low": 8392.3604,
+      "close": 8405.0098,
+      "date": "2026-12-30"
     },
     "FTSE": {
-      "open": 10938.5,
-      "high": 10975.5996,
-      "low": 10923.0,
-      "close": 10945.5,
-      "date": "2026-12-29"
+      "open": 10946.7998,
+      "high": 10987.0,
+      "low": 10946.0996,
+      "close": 10948.5996,
+      "date": "2026-12-30"
     },
     "SPX": {
-      "open": 7406.8501,
-      "high": 7418.0298,
-      "low": 7376.7402,
-      "close": 7393.3999,
-      "date": "2026-12-29"
+      "open": 7397.3198,
+      "high": 7401.7002,
+      "low": 7300.6401,
+      "close": 7331.4399,
+      "date": "2026-12-30"
     },
     "NDX": {
-      "open": 27864.5391,
-      "high": 27943.5,
-      "low": 27697.7598,
-      "close": 27755.7695,
-      "date": "2026-12-29"
+      "open": 27832.7305,
+      "high": 27887.6406,
+      "low": 27374.3496,
+      "close": 27555.1797,
+      "date": "2026-12-30"
     },
     "DJI": {
-      "open": 50456.1094,
-      "high": 50584.9883,
-      "low": 50344.0391,
-      "close": 50455.9414,
-      "date": "2026-12-29"
+      "open": 50448.6602,
+      "high": 50495.6914,
+      "low": 49858.8281,
+      "close": 49962.5117,
+      "date": "2026-12-30"
     },
     "N225": {
-      "open": 60295.2109,
-      "high": 60755.8086,
-      "low": 60290.5703,
-      "close": 60755.8086,
-      "date": "2026-12-29"
+      "open": 60564.5195,
+      "high": 61155.0586,
+      "low": 60507.1914,
+      "close": 61060.4609,
+      "date": "2026-12-30"
     },
     "HSI": {
-      "open": 22552.1602,
-      "high": 22645.8203,
-      "low": 22478.2891,
-      "close": 22496.0898,
-      "date": "2026-12-29"
+      "open": 22425.2402,
+      "high": 22797.3398,
+      "low": 22421.6797,
+      "close": 22723.8105,
+      "date": "2026-12-30"
     }
   },
   "forex": {
     "EURUSD": {
-      "open": 1.0673,
-      "high": 1.0691,
-      "low": 1.0637,
-      "close": 1.0676,
-      "date": "2026-12-29"
+      "open": 1.0626,
+      "high": 1.0635,
+      "low": 1.0597,
+      "close": 1.0629,
+      "date": "2026-12-30"
     },
     "GBPUSD": {
-      "open": 1.2778,
-      "high": 1.2805,
-      "low": 1.2742,
-      "close": 1.2778,
-      "date": "2026-12-29"
+      "open": 1.273,
+      "high": 1.2738,
+      "low": 1.2699,
+      "close": 1.2732,
+      "date": "2026-12-30"
     }
   },
   "vix": {
-    "value": 15.53,
-    "change_24h_pct": -0.13,
-    "date": "2026-12-30"
+    "value": 17.81,
+    "change_24h_pct": 5.89,
+    "date": "2026-12-31"
   },
-  "macro_calendar_today": [
-    {
-      "time_paris": "20:00",
-      "country": "USD",
-      "indicator": "FOMC Meeting Minutes",
-      "consensus": "",
-      "previous": "",
-      "impact": "High"
-    }
-  ],
+  "macro_calendar_today": [],
   "news_bbc": [
     {
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 10:47:35 GMT"
+      "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+      "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
+      "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 12:06:55 GMT"
     },
     {
-      "title": "The end of the world? Why some experts are worried - and others aren't",
-      "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
-      "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 01:03:49 GMT"
+      "title": "Household energy bills forecast to fall in spring - but by just 1%",
+      "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+      "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 09:21:59 GMT"
     },
     {
-      "title": "Discount retailer Poundstretcher on brink of administration",
-      "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
-      "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 29 Dec 2026 16:18:28 GMT"
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 07:20:23 GMT"
     },
     {
-      "title": "India's biggest corporate feuds that went public in 2026",
-      "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
-      "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 01:40:10 GMT"
+      "title": "Bet365 boss gets £276m payout but profits fall",
+      "summary": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
+      "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 08:11:04 GMT"
     },
     {
-      "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
-      "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 28 Dec 2026 09:25:52 GMT"
+      "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+      "summary": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+      "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 00:07:05 GMT"
     },
     {
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 28 Dec 2026 08:29:23 GMT"
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 01:52:39 GMT"
     },
     {
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 28 Dec 2026 03:37:58 GMT"
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 15:32:19 GMT"
     },
     {
-      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-      "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 27 Dec 2026 19:16:26 GMT"
+      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 16:27:31 GMT"
     }
   ],
   "sources_status": {
@@ -147,7 +138,7 @@
     "yfinance_forex_ok_count": 2,
     "yfinance_forex_total": 2,
     "yfinance_vix_ok": true,
-    "ff_macro_calendar_ok": true,
+    "ff_macro_calendar_ok": false,
     "bbc_news_ok": true
   }
 }
