@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-31T13:31:24.845169+00:00",
-  "generated_at_paris": "2026-12-31T14:31:24.845169+01:00",
-  "date_paris": "2026-12-31",
+  "generated_at_utc": "2027-01-01T13:25:00.869762+00:00",
+  "generated_at_paris": "2027-01-01T14:25:00.869762+01:00",
+  "date_paris": "2027-01-01",
   "indices": {
     "DAX": {
       "open": 26541.1895,
@@ -11,39 +11,39 @@
       "date": "2026-12-30"
     },
     "CAC": {
-      "open": 8406.4102,
-      "high": 8420.75,
-      "low": 8392.3604,
-      "close": 8405.0098,
-      "date": "2026-12-30"
+      "open": 8368.4697,
+      "high": 8377.9199,
+      "low": 8340.8203,
+      "close": 8377.9199,
+      "date": "2026-12-31"
     },
     "FTSE": {
-      "open": 10946.7998,
-      "high": 10987.0,
-      "low": 10946.0996,
-      "close": 10948.5996,
-      "date": "2026-12-30"
+      "open": 10949.9004,
+      "high": 10981.5,
+      "low": 10939.9004,
+      "close": 10960.2998,
+      "date": "2026-12-31"
     },
     "SPX": {
-      "open": 7397.3198,
-      "high": 7401.7002,
-      "low": 7300.6401,
-      "close": 7331.4399,
-      "date": "2026-12-30"
+      "open": 7314.3701,
+      "high": 7322.6001,
+      "low": 7217.9199,
+      "close": 7265.6099,
+      "date": "2026-12-31"
     },
     "NDX": {
-      "open": 27832.7305,
-      "high": 27887.6406,
-      "low": 27374.3496,
-      "close": 27555.1797,
-      "date": "2026-12-30"
+      "open": 27521.2891,
+      "high": 27536.7207,
+      "low": 27027.9395,
+      "close": 27264.3594,
+      "date": "2026-12-31"
     },
     "DJI": {
-      "open": 50448.6602,
-      "high": 50495.6914,
-      "low": 49858.8281,
-      "close": 49962.5117,
-      "date": "2026-12-30"
+      "open": 49843.8711,
+      "high": 49843.8711,
+      "low": 49236.8594,
+      "close": 49520.7812,
+      "date": "2026-12-31"
     },
     "N225": {
       "open": 60564.5195,
@@ -53,47 +53,59 @@
       "date": "2026-12-30"
     },
     "HSI": {
-      "open": 22425.2402,
-      "high": 22797.3398,
-      "low": 22421.6797,
-      "close": 22723.8105,
-      "date": "2026-12-30"
+      "open": 22573.6699,
+      "high": 22773.4805,
+      "low": 22564.5605,
+      "close": 22773.4805,
+      "date": "2026-12-31"
     }
   },
   "forex": {
     "EURUSD": {
-      "open": 1.0626,
-      "high": 1.0635,
-      "low": 1.0597,
-      "close": 1.0629,
-      "date": "2026-12-30"
+      "open": 1.0597,
+      "high": 1.0608,
+      "low": 1.0551,
+      "close": 1.0597,
+      "date": "2026-12-31"
     },
     "GBPUSD": {
-      "open": 1.273,
-      "high": 1.2738,
-      "low": 1.2699,
-      "close": 1.2732,
-      "date": "2026-12-30"
+      "open": 1.2701,
+      "high": 1.2731,
+      "low": 1.2663,
+      "close": 1.2701,
+      "date": "2026-12-31"
     }
   },
   "vix": {
-    "value": 17.89,
-    "change_24h_pct": 6.36,
+    "value": 17.69,
+    "change_24h_pct": 5.17,
     "date": "2026-12-31"
   },
   "macro_calendar_today": [],
   "news_bbc": [
     {
+      "title": "Energy bills rise for millions as price cap jumps by 26%",
+      "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 10:43:50 GMT"
+    },
+    {
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 04:10:27 GMT"
+    },
+    {
+      "title": "Why has the US banned Chinese cars?",
+      "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 15:16:36 GMT"
+    },
+    {
       "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
       "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
       "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 31 Dec 2026 12:06:55 GMT"
-    },
-    {
-      "title": "Household energy bills forecast to fall in spring - but by just 1%",
-      "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-      "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 09:21:59 GMT"
     },
     {
       "title": "Trump signs legislation to ban Chinese cars from US market",
@@ -114,22 +126,10 @@
       "published": "Thu, 31 Dec 2026 00:07:05 GMT"
     },
     {
-      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 01:52:39 GMT"
-    },
-    {
-      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 15:32:19 GMT"
-    },
-    {
-      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 16:27:31 GMT"
+      "title": "Household energy bills forecast to fall in spring - but by just 1%",
+      "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+      "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 09:21:59 GMT"
     }
   ],
   "sources_status": {
